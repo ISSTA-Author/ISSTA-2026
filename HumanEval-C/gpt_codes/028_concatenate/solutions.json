@@ -1,0 +1,50 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "concat",
+          "code": "void concat(char strs[][100], int n) {\n    for (int i = 0; i < n; i++) {\n        printf(\"%s\", strs[i]);\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    char strs[n][100];\n    for (int i = 0; i < n; i++) scanf(\"%s\", strs[i]);\n    concat(strs, n);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "join_strings",
+          "code": "void join_strings(char strings[][100], int count) {\n    for (int i = 0; i < count; i++) {\n        printf(\"%s\", strings[i]);\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int num;\n    scanf(\"%d\", &num);\n    char data[num][100];\n    for (int i = 0; i < num; i++) scanf(\"%s\", data[i]);\n    join_strings(data, num);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

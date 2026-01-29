@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "unique_sorted",
+          "code": "void unique_sorted(int *arr, int n) {\n    int result[1000], count = 0;\n    for (int i = 0; i < n; i++) {\n        int found = 0;\n        for (int j = 0; j < count; j++) {\n            if (result[j] == arr[i]) {\n                found = 1;\n                break;\n            }\n        }\n        if (!found) result[count++] = arr[i];\n    }\n    for (int i = 0; i < count-1; i++) {\n        for (int j = i+1; j < count; j++) {\n            if (result[i] > result[j]) {\n                int temp = result[i];\n                result[i] = result[j];\n                result[j] = temp;\n            }\n        }\n    }\n    for (int i = 0; i < count; i++) {\n        printf(\"%d\", result[i]);\n        if (i < count-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    unique_sorted(arr, n);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "distinct_sorted",
+          "code": "void distinct_sorted(int *nums, int size) {\n    int output[1000], num = 0;\n    for (int i = 0; i < size; i++) {\n        int exists = 0;\n        for (int j = 0; j < num; j++) {\n            if (output[j] == nums[i]) {\n                exists = 1;\n                break;\n            }\n        }\n        if (!exists) output[num++] = nums[i];\n    }\n    for (int i = 0; i < num-1; i++) {\n        for (int j = i+1; j < num; j++) {\n            if (output[i] > output[j]) {\n                int tmp = output[i];\n                output[i] = output[j];\n                output[j] = tmp;\n            }\n        }\n    }\n    for (int i = 0; i < num; i++) {\n        printf(\"%d\", output[i]);\n        if (i < num-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int count;\n    scanf(\"%d\", &count);\n    int data[count];\n    for (int i = 0; i < count; i++) scanf(\"%d\", &data[i]);\n    distinct_sorted(data, count);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

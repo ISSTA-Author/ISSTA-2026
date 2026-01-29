@@ -1,0 +1,42 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "find_closest",
+          "code": "void find_closest(double *arr, int n) {\n    double min_diff = 1e9;\n    int idx1 = 0, idx2 = 1;\n    for (int i = 0; i < n-1; i++) {\n        for (int j = i+1; j < n; j++) {\n            double diff = fabs(arr[i] - arr[j]);\n            if (diff < min_diff) {\n                min_diff = diff;\n                idx1 = i;\n                idx2 = j;\n            }\n        }\n    }\n    if (arr[idx1] < arr[idx2])\n        printf(\"%f %f\\n\", arr[idx1], arr[idx2]);\n    else\n        printf(\"%f %f\\n\", arr[idx2], arr[idx1]);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    double arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%lf\", &arr[i]);\n    find_closest(arr, n);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "get_pair",
+          "code": "void get_pair(double *nums, int size) {\n    double smallest_diff = 1e9;\n    int a = 0, b = 1;\n    for (int i = 0; i < size-1; i++) {\n        for (int j = i+1; j < size; j++) {\n            double d = fabs(nums[i] - nums[j]);\n            if (d < smallest_diff) {\n                smallest_diff = d;\n                a = i;\n                b = j;\n            }\n        }\n    }\n    if (nums[a] < nums[b])\n        printf(\"%f %f\\n\", nums[a], nums[b]);\n    else\n        printf(\"%f %f\\n\", nums[b], nums[a]);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int count;\n    scanf(\"%d\", &count);\n    double data[count];\n    for (int i = 0; i < count; i++) scanf(\"%lf\", &data[i]);\n    get_pair(data, count);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    }
+  ]
+}

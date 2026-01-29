@@ -1,0 +1,42 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "count_distinct",
+          "code": "int count_distinct(char *s) {\n    int seen[256] = {0}, count = 0;\n    for (int i = 0; s[i]; i++) {\n        char c = tolower(s[i]);\n        if (!seen[(int)c]) {\n            seen[(int)c] = 1;\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%s\", s);\n    printf(\"%d\\n\", count_distinct(s));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "unique_chars",
+          "code": "int unique_chars(char *str) {\n    int found[256] = {0}, total = 0;\n    for (int i = 0; str[i]; i++) {\n        char ch = tolower(str[i]);\n        if (!found[(int)ch]) {\n            found[(int)ch] = 1;\n            total++;\n        }\n    }\n    return total;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char input[1000];\n    scanf(\"%s\", input);\n    printf(\"%d\\n\", unique_chars(input));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

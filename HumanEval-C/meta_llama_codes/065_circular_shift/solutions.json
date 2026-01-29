@@ -1,0 +1,124 @@
+{
+  "problem_id": "065_circular_shift",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "circular_shift",
+          "code": "void circular_shift(char *num_str, int shift, char *result) {\n    int len = strlen(num_str);\n    if (shift > len) {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[len - 1 - i];\n        }\n        result[len] = '\\0';\n    } else {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[(i + shift) % len];\n        }\n        result[len] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num, shift;\n    scanf(\"%d %d\", &num, &shift);\n    char num_str[50];\n    sprintf(num_str, \"%d\", num);\n    char result[50];\n    circular_shift(num_str, shift, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "circular_shift",
+          "code": "void circular_shift(char *num_str, int shift, char *result) {\n    int len = strlen(num_str);\n    if (shift > len) {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[len - 1 - i];\n        }\n        result[len] = '\\0';\n    } else {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[(i + shift) % len];\n        }\n        result[len] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num, shift;\n    scanf(\"%d %d\", &num, &shift);\n    char num_str[50];\n    sprintf(num_str, \"%d\", num);\n    char result[50];\n    circular_shift(num_str, shift, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "circular_shift",
+          "code": "void circular_shift(char *num_str, int shift, char *result) {\n    int len = strlen(num_str);\n    if (shift > len) {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[len - 1 - i];\n        }\n        result[len] = '\\0';\n    } else {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[(i + shift) % len];\n        }\n        result[len] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num, shift;\n    scanf(\"%d %d\", &num, &shift);\n    char num_str[50];\n    sprintf(num_str, \"%d\", num);\n    char result[50];\n    circular_shift(num_str, shift, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "circular_shift",
+          "code": "void circular_shift(char *num_str, int shift, char *result) {\n    int len = strlen(num_str);\n    if (shift > len) {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[len - 1 - i];\n        }\n        result[len] = '\\0';\n    } else {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[(i + shift) % len];\n        }\n        result[len] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num, shift;\n    scanf(\"%d %d\", &num, &shift);\n    char num_str[50];\n    sprintf(num_str, \"%d\", num);\n    char result[50];\n    circular_shift(num_str, shift, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "circular_shift",
+          "code": "void circular_shift(char *num_str, int shift, char *result) {\n    int len = strlen(num_str);\n    if (shift > len) {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[len - 1 - i];\n        }\n        result[len] = '\\0';\n    } else {\n        for (int i = 0; i < len; i++) {\n            result[i] = num_str[(i + shift) % len];\n        }\n        result[len] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num, shift;\n    scanf(\"%d %d\", &num, &shift);\n    char num_str[50];\n    sprintf(num_str, \"%d\", num);\n    char result[50];\n    circular_shift(num_str, shift, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>",
+    "<string.h>"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Add two numbers",
+      "code": "int add(int x, int y) {\n    return x + y;\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    int x, y;\n    scanf(\"%d %d\", &x, &y);\n    printf(\"%d\\n\", add(x, y));\n    return 0;\n}"
+    }
+  ]
+}

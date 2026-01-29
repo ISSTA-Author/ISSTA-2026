@@ -1,0 +1,164 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "is_vowel",
+          "code": "int is_vowel(char c) {\n    return c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "count_upper",
+          "code": "int count_upper(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i += 2) {\n        if (is_vowel(s[i])) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[10000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    printf(\"%d\\n\", count_upper(s));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "is_vowel",
+          "code": "int is_vowel(char c) {\n    return c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "count_upper",
+          "code": "int count_upper(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i += 2) {\n        if (is_vowel(s[i])) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[10000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    printf(\"%d\\n\", count_upper(s));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "is_vowel",
+          "code": "int is_vowel(char c) {\n    return c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "count_upper",
+          "code": "int count_upper(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i += 2) {\n        if (is_vowel(s[i])) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[10000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    printf(\"%d\\n\", count_upper(s));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "is_vowel",
+          "code": "int is_vowel(char c) {\n    return c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "count_upper",
+          "code": "int count_upper(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i += 2) {\n        if (is_vowel(s[i])) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[10000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    printf(\"%d\\n\", count_upper(s));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "is_vowel",
+          "code": "int is_vowel(char c) {\n    return c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "count_upper",
+          "code": "int count_upper(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i += 2) {\n        if (is_vowel(s[i])) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[10000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    printf(\"%d\\n\", count_upper(s));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

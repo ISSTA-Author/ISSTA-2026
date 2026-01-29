@@ -1,0 +1,139 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "clause1_0",
+          "code": "double triangle_area(double a, double b, double c) {\n    if (a + b <= c || a + c <= b || b + c <= a) return -1;\n    double s = (a + b + c) / 2.0;\n    return sqrt(s * (s - a) * (s - b) * (s - c));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double a, b, c;\n    scanf(\"%lf %lf %lf\", &a, &b, &c);\n    double area = triangle_area(a, b, c);\n    if (area == -1) {\n        printf(\"-1\\n\");\n    } else {\n        printf(\"%.2f\\n\", area);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "clause2_0",
+          "code": "double triangle_area(double a, double b, double c) {\n    if (a + b <= c || a + c <= b || b + c <= a) return -1;\n    double s = (a + b + c) / 2.0;\n    return sqrt(s * (s - a) * (s - b) * (s - c));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double a, b, c;\n    scanf(\"%lf %lf %lf\", &a, &b, &c);\n    double area = triangle_area(a, b, c);\n    if (area == -1) {\n        printf(\"-1\\n\");\n    } else {\n        printf(\"%.2f\\n\", area);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "clause3_0",
+          "code": "double triangle_area(double a, double b, double c) {\n    if (a + b <= c || a + c <= b || b + c <= a) return -1;\n    double s = (a + b + c) / 2.0;\n    return sqrt(s * (s - a) * (s - b) * (s - c));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double a, b, c;\n    scanf(\"%lf %lf %lf\", &a, &b, &c);\n    double area = triangle_area(a, b, c);\n    if (area == -1) {\n        printf(\"-1\\n\");\n    } else {\n        printf(\"%.2f\\n\", area);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "clause4_0",
+          "code": "double triangle_area(double a, double b, double c) {\n    if (a + b <= c || a + c <= b || b + c <= a) return -1;\n    double s = (a + b + c) / 2.0;\n    return sqrt(s * (s - a) * (s - b) * (s - c));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double a, b, c;\n    scanf(\"%lf %lf %lf\", &a, &b, &c);\n    double area = triangle_area(a, b, c);\n    if (area == -1) {\n        printf(\"-1\\n\");\n    } else {\n        printf(\"%.2f\\n\", area);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "clause5_0",
+          "code": "double triangle_area(double a, double b, double c) {\n    if (a + b <= c || a + c <= b || b + c <= a) return -1;\n    double s = (a + b + c) / 2.0;\n    return sqrt(s * (s - a) * (s - b) * (s - c));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double a, b, c;\n    scanf(\"%lf %lf %lf\", &a, &b, &c);\n    double area = triangle_area(a, b, c);\n    if (area == -1) {\n        printf(\"-1\\n\");\n    } else {\n        printf(\"%.2f\\n\", area);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

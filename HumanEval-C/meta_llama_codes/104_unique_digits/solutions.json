@@ -1,0 +1,118 @@
+{
+  "problem_id": "104_unique_digits",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "get_unique_sorted_digits",
+          "code": "void get_unique_sorted_digits(int *arr, int n, int *result, int *result_len) {\n    int digits[10] = {0};\n    for (int i = 0; i < n; i++) {\n        int num = arr[i];\n        if (num < 0) num = -num;\n        while (num > 0) {\n            int digit = num % 10;\n            if (digit % 2 == 1) {\n                digits[digit] = 1;\n            }\n            num /= 10;\n        }\n    }\n    *result_len = 0;\n    for (int i = 9; i >= 0; i--) {\n        if (digits[i]) {\n            result[(*result_len)++] = i;\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result[10];\n    int result_len;\n    get_unique_sorted_digits(arr, n, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%d\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "get_unique_sorted_digits",
+          "code": "void get_unique_sorted_digits(int *arr, int n, int *result, int *result_len) {\n    int digits[10] = {0};\n    for (int i = 0; i < n; i++) {\n        int num = arr[i];\n        if (num < 0) num = -num;\n        while (num > 0) {\n            int digit = num % 10;\n            if (digit % 2 == 1) {\n                digits[digit] = 1;\n            }\n            num /= 10;\n        }\n    }\n    *result_len = 0;\n    for (int i = 9; i >= 0; i--) {\n        if (digits[i]) {\n            result[(*result_len)++] = i;\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result[10];\n    int result_len;\n    get_unique_sorted_digits(arr, n, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%d\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "get_unique_sorted_digits",
+          "code": "void get_unique_sorted_digits(int *arr, int n, int *result, int *result_len) {\n    int digits[10] = {0};\n    for (int i = 0; i < n; i++) {\n        int num = arr[i];\n        if (num < 0) num = -num;\n        while (num > 0) {\n            int digit = num % 10;\n            if (digit % 2 == 1) {\n                digits[digit] = 1;\n            }\n            num /= 10;\n        }\n    }\n    *result_len = 0;\n    for (int i = 9; i >= 0; i--) {\n        if (digits[i]) {\n            result[(*result_len)++] = i;\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result[10];\n    int result_len;\n    get_unique_sorted_digits(arr, n, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%d\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "get_unique_sorted_digits",
+          "code": "void get_unique_sorted_digits(int *arr, int n, int *result, int *result_len) {\n    int digits[10] = {0};\n    for (int i = 0; i < n; i++) {\n        int num = arr[i];\n        if (num < 0) num = -num;\n        while (num > 0) {\n            int digit = num % 10;\n            if (digit % 2 == 1) {\n                digits[digit] = 1;\n            }\n            num /= 10;\n        }\n    }\n    *result_len = 0;\n    for (int i = 9; i >= 0; i--) {\n        if (digits[i]) {\n            result[(*result_len)++] = i;\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result[10];\n    int result_len;\n    get_unique_sorted_digits(arr, n, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%d\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "get_unique_sorted_digits",
+          "code": "void get_unique_sorted_digits(int *arr, int n, int *result, int *result_len) {\n    int digits[10] = {0};\n    for (int i = 0; i < n; i++) {\n        int num = arr[i];\n        if (num < 0) num = -num;\n        while (num > 0) {\n            int digit = num % 10;\n            if (digit % 2 == 1) {\n                digits[digit] = 1;\n            }\n            num /= 10;\n        }\n    }\n    *result_len = 0;\n    for (int i = 9; i >= 0; i--) {\n        if (digits[i]) {\n            result[(*result_len)++] = i;\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result[10];\n    int result_len;\n    get_unique_sorted_digits(arr, n, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%d\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>"
+  ]
+}

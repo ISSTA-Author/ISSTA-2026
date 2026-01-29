@@ -1,0 +1,14 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Calculate modular power",
+      "code": "int modp(int n, int p) {\n    int result = 1;\n    for (int i = 0; i < n; i++) {\n        result = (result * 2) % p;\n    }\n    return result;\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    int n, p;\n    scanf(\"%d %d\", &n, &p);\n    printf(\"%d\\n\", modp(n, p));\n    return 0;\n}"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "get_num_value",
+          "code": "int get_num_value(char *word) {\n    if (strcmp(word, \"zero\") == 0) return 0;\n    if (strcmp(word, \"one\") == 0) return 1;\n    if (strcmp(word, \"two\") == 0) return 2;\n    if (strcmp(word, \"three\") == 0) return 3;\n    if (strcmp(word, \"four\") == 0) return 4;\n    if (strcmp(word, \"five\") == 0) return 5;\n    if (strcmp(word, \"six\") == 0) return 6;\n    if (strcmp(word, \"seven\") == 0) return 7;\n    if (strcmp(word, \"eight\") == 0) return 8;\n    if (strcmp(word, \"nine\") == 0) return 9;\n    return -1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_numbers",
+          "code": "void sort_numbers(char *s) {\n    char words[100][20];\n    int count = 0;\n    char *token = strtok(s, \" \");\n    while (token) {\n        strcpy(words[count++], token);\n        token = strtok(NULL, \" \");\n    }\n    for (int i = 0; i < count-1; i++) {\n        for (int j = i+1; j < count; j++) {\n            if (get_num_value(words[i]) > get_num_value(words[j])) {\n                char temp[20];\n                strcpy(temp, words[i]);\n                strcpy(words[i], words[j]);\n                strcpy(words[j], temp);\n            }\n        }\n    }\n    for (int i = 0; i < count; i++) {\n        printf(\"%s\", words[i]);\n        if (i < count-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%[^\\n]\", s);\n    sort_numbers(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "word_to_int",
+          "code": "int word_to_int(char *w) {\n    if (strcmp(w, \"zero\") == 0) return 0;\n    if (strcmp(w, \"one\") == 0) return 1;\n    if (strcmp(w, \"two\") == 0) return 2;\n    if (strcmp(w, \"three\") == 0) return 3;\n    if (strcmp(w, \"four\") == 0) return 4;\n    if (strcmp(w, \"five\") == 0) return 5;\n    if (strcmp(w, \"six\") == 0) return 6;\n    if (strcmp(w, \"seven\") == 0) return 7;\n    if (strcmp(w, \"eight\") == 0) return 8;\n    if (strcmp(w, \"nine\") == 0) return 9;\n    return -1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_word_nums",
+          "code": "void sort_word_nums(char *input) {\n    char items[100][20];\n    int num = 0;\n    char *tok = strtok(input, \" \");\n    while (tok) {\n        strcpy(items[num++], tok);\n        tok = strtok(NULL, \" \");\n    }\n    for (int i = 0; i < num-1; i++) {\n        for (int j = i+1; j < num; j++) {\n            if (word_to_int(items[i]) > word_to_int(items[j])) {\n                char tmp[20];\n                strcpy(tmp, items[i]);\n                strcpy(items[i], items[j]);\n                strcpy(items[j], tmp);\n            }\n        }\n    }\n    for (int i = 0; i < num; i++) {\n        printf(\"%s\", items[i]);\n        if (i < num-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char data[1000];\n    scanf(\"%[^\\n]\", data);\n    sort_word_nums(data);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ]
+}

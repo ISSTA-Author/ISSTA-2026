@@ -1,0 +1,125 @@
+{
+  "problem_id": "071_triangle_area",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "calculate_area",
+          "code": "double calculate_area(double a, double h) {\n    if (a <= 0 || h <= 0) {\n        return -1;\n    }\n    return (a * h) / 2.0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    double a, h;\n    scanf(\"%lf %lf\", &a, &h);\n    \n    double result = calculate_area(a, h);\n    printf(\"%.2f\\n\", result);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "calculate_area",
+          "code": "double calculate_area(double a, double h) {\n    if (a <= 0 || h <= 0) {\n        return -1;\n    }\n    return (a * h) / 2.0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    double a, h;\n    scanf(\"%lf %lf\", &a, &h);\n    \n    double result = calculate_area(a, h);\n    printf(\"%.2f\\n\", result);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "calculate_area",
+          "code": "double calculate_area(double a, double h) {\n    if (a <= 0 || h <= 0) {\n        return -1;\n    }\n    return (a * h) / 2.0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    double a, h;\n    scanf(\"%lf %lf\", &a, &h);\n    \n    double result = calculate_area(a, h);\n    printf(\"%.2f\\n\", result);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "calculate_area",
+          "code": "double calculate_area(double a, double h) {\n    if (a <= 0 || h <= 0) {\n        return -1;\n    }\n    return (a * h) / 2.0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    double a, h;\n    scanf(\"%lf %lf\", &a, &h);\n    \n    double result = calculate_area(a, h);\n    printf(\"%.2f\\n\", result);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "calculate_area",
+          "code": "double calculate_area(double a, double h) {\n    if (a <= 0 || h <= 0) {\n        return -1;\n    }\n    return (a * h) / 2.0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    double a, h;\n    scanf(\"%lf %lf\", &a, &h);\n    \n    double result = calculate_area(a, h);\n    printf(\"%.2f\\n\", result);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

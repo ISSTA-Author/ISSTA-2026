@@ -1,0 +1,62 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "calculate_mean",
+          "code": "double calculate_mean(double *arr, int n) {\n    double sum = 0;\n    for (int i = 0; i < n; i++) sum += arr[i];\n    return sum / n;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "calculate_mad",
+          "code": "double calculate_mad(double *arr, int n, double mean) {\n    double sum = 0;\n    for (int i = 0; i < n; i++) sum += fabs(arr[i] - mean);\n    return sum / n;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    double arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%lf\", &arr[i]);\n    double mean = calculate_mean(arr, n);\n    double mad = calculate_mad(arr, n, mean);\n    printf(\"%f\\n\", mad);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "mean",
+          "code": "double mean(double *data, int size) {\n    double total = 0;\n    for (int i = 0; i < size; i++) total += data[i];\n    return total / size;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "mad",
+          "code": "double mad(double *data, int size, double avg) {\n    double total = 0;\n    for (int i = 0; i < size; i++) total += fabs(data[i] - avg);\n    return total / size;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int count;\n    scanf(\"%d\", &count);\n    double numbers[count];\n    for (int i = 0; i < count; i++) scanf(\"%lf\", &numbers[i]);\n    double avg = mean(numbers, count);\n    double deviation = mad(numbers, count, avg);\n    printf(\"%f\\n\", deviation);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    }
+  ]
+}

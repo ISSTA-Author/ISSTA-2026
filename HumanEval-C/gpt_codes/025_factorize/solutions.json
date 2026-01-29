@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "factorize",
+          "code": "void factorize(int n) {\n    int first = 1;\n    for (int i = 2; i <= n; i++) {\n        while (n % i == 0) {\n            if (!first) printf(\" \");\n            printf(\"%d\", i);\n            first = 0;\n            n /= i;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    factorize(n);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "get_factors",
+          "code": "void get_factors(int num) {\n    int found = 0;\n    for (int i = 2; i <= num; i++) {\n        while (num % i == 0) {\n            if (found > 0) printf(\" \");\n            printf(\"%d\", i);\n            found++;\n            num /= i;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int x;\n    scanf(\"%d\", &x);\n    get_factors(x);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

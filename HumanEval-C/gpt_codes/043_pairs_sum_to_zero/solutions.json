@@ -1,0 +1,14 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Check pairs for zero sum",
+      "code": "int pairs_sum_to_zero(int* arr, int n) {\n    for (int i = 0; i < n - 1; i++) {\n        for (int j = i + 1; j < n; j++) {\n            if (arr[i] + arr[j] == 0) return 1;\n        }\n    }\n    return 0;\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    printf(\"%s\\n\", pairs_sum_to_zero(arr, n) ? \"True\" : \"False\");\n    return 0;\n}"
+    }
+  ]
+}

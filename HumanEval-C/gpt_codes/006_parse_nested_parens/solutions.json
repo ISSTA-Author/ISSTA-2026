@@ -1,0 +1,50 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "max_depth",
+          "code": "int max_depth(char *s) {\n    int depth = 0, max_d = 0;\n    for (int i = 0; s[i]; i++) {\n        if (s[i] == '(') depth++;\n        else if (s[i] == ')') depth--;\n        if (depth > max_d) max_d = depth;\n    }\n    return max_d;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[1000];\n    scanf(\"%s\", s);\n    printf(\"%d\\n\", max_depth(s));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "deepest",
+          "code": "int deepest(char *str) {\n    int current = 0, maximum = 0;\n    for (int i = 0; str[i]; i++) {\n        if (str[i] == '(') current++;\n        else if (str[i] == ')') current--;\n        if (current > maximum) maximum = current;\n    }\n    return maximum;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char input[1000];\n    scanf(\"%s\", input);\n    printf(\"%d\\n\", deepest(input));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

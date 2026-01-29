@@ -1,0 +1,14 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Calculate triangle area",
+      "code": "double triangle_area(double a, double h) {\n    return a * h / 2.0;\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    double a, h;\n    scanf(\"%lf %lf\", &a, &h);\n    printf(\"%.1f\\n\", triangle_area(a, h));\n    return 0;\n}"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Calculate fib4 sequence",
+      "code": "int fib4(int n) {\n    if (n < 2) return 0;\n    if (n == 2) return 2;\n    if (n == 3) return 0;\n    int a = 0, b = 0, c = 2, d = 0;\n    for (int i = 4; i <= n; i++) {\n        int next = a + b + c + d;\n        a = b; b = c; c = d; d = next;\n    }\n    return d;\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    printf(\"%d\\n\", fib4(n));\n    return 0;\n}"
+    }
+  ]
+}

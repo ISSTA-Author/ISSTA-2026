@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "extract_groups",
+          "code": "void extract_groups(char *input) {\n    int depth = 0;\n    int start = -1;\n    for (int i = 0; input[i]; i++) {\n        if (input[i] == '(') {\n            if (depth == 0) start = i;\n            depth++;\n        } else if (input[i] == ')') {\n            depth--;\n            if (depth == 0 && start >= 0) {\n                for (int j = start; j <= i; j++) printf(\"%c\", input[j]);\n                printf(\"\\n\");\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char input[1000];\n    fgets(input, 1000, stdin);\n    extract_groups(input);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "print_groups",
+          "code": "void print_groups(char *line) {\n    int level = 0;\n    int begin = -1;\n    for (int i = 0; line[i]; i++) {\n        if (line[i] == '(') {\n            if (level == 0) begin = i;\n            level++;\n        } else if (line[i] == ')') {\n            level--;\n            if (level == 0 && begin >= 0) {\n                for (int j = begin; j <= i; j++) printf(\"%c\", line[j]);\n                printf(\"\\n\");\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char str[1000];\n    fgets(str, 1000, stdin);\n    print_groups(str);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "compute_sum",
+          "code": "int compute_sum(int *arr, int n) {\n    int sum = 0;\n    for (int i = 0; i < n; i++) sum += arr[i];\n    return sum;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "compute_product",
+          "code": "int compute_product(int *arr, int n) {\n    int prod = 1;\n    for (int i = 0; i < n; i++) prod *= arr[i];\n    return prod;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int sum = compute_sum(arr, n);\n    int prod = compute_product(arr, n);\n    printf(\"%d %d\\n\", sum, prod);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "sum_all",
+          "code": "int sum_all(int *nums, int size) {\n    int total = 0;\n    for (int i = 0; i < size; i++) total += nums[i];\n    return total;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "product_all",
+          "code": "int product_all(int *nums, int size) {\n    int result = 1;\n    for (int i = 0; i < size; i++) result *= nums[i];\n    return result;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int count;\n    scanf(\"%d\", &count);\n    int values[count];\n    for (int i = 0; i < count; i++) scanf(\"%d\", &values[i]);\n    printf(\"%d %d\\n\", sum_all(values, count), product_all(values, count));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

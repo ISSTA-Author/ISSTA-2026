@@ -1,0 +1,139 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "check_dict_case",
+          "code": "int check_dict_case(const char *dict) {\n    if (strlen(dict) == 0) return 0;\n    int has_upper = 0, has_lower = 0;\n    for (int i = 0; dict[i]; i++) {\n        if (isupper(dict[i])) has_upper = 1;\n        if (islower(dict[i])) has_lower = 1;\n    }\n    return (has_upper && !has_lower) || (has_lower && !has_upper);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char dict[10000];\n    fgets(dict, sizeof(dict), stdin);\n    dict[strcspn(dict, \"\\n\")] = 0;\n    printf(\"%s\\n\", check_dict_case(dict) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "check_dict_case",
+          "code": "int check_dict_case(const char *dict) {\n    if (strlen(dict) == 0) return 0;\n    int has_upper = 0, has_lower = 0;\n    for (int i = 0; dict[i]; i++) {\n        if (isupper(dict[i])) has_upper = 1;\n        if (islower(dict[i])) has_lower = 1;\n    }\n    return (has_upper && !has_lower) || (has_lower && !has_upper);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char dict[10000];\n    fgets(dict, sizeof(dict), stdin);\n    dict[strcspn(dict, \"\\n\")] = 0;\n    printf(\"%s\\n\", check_dict_case(dict) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "check_dict_case",
+          "code": "int check_dict_case(const char *dict) {\n    if (strlen(dict) == 0) return 0;\n    int has_upper = 0, has_lower = 0;\n    for (int i = 0; dict[i]; i++) {\n        if (isupper(dict[i])) has_upper = 1;\n        if (islower(dict[i])) has_lower = 1;\n    }\n    return (has_upper && !has_lower) || (has_lower && !has_upper);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char dict[10000];\n    fgets(dict, sizeof(dict), stdin);\n    dict[strcspn(dict, \"\\n\")] = 0;\n    printf(\"%s\\n\", check_dict_case(dict) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "check_dict_case",
+          "code": "int check_dict_case(const char *dict) {\n    if (strlen(dict) == 0) return 0;\n    int has_upper = 0, has_lower = 0;\n    for (int i = 0; dict[i]; i++) {\n        if (isupper(dict[i])) has_upper = 1;\n        if (islower(dict[i])) has_lower = 1;\n    }\n    return (has_upper && !has_lower) || (has_lower && !has_upper);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char dict[10000];\n    fgets(dict, sizeof(dict), stdin);\n    dict[strcspn(dict, \"\\n\")] = 0;\n    printf(\"%s\\n\", check_dict_case(dict) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "check_dict_case",
+          "code": "int check_dict_case(const char *dict) {\n    if (strlen(dict) == 0) return 0;\n    int has_upper = 0, has_lower = 0;\n    for (int i = 0; dict[i]; i++) {\n        if (isupper(dict[i])) has_upper = 1;\n        if (islower(dict[i])) has_lower = 1;\n    }\n    return (has_upper && !has_lower) || (has_lower && !has_upper);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char dict[10000];\n    fgets(dict, sizeof(dict), stdin);\n    dict[strcspn(dict, \"\\n\")] = 0;\n    printf(\"%s\\n\", check_dict_case(dict) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "filter_strings",
+          "code": "void filter_strings(char strs[][100], int n, char *substr) {\n    int count = 0;\n    for (int i = 0; i < n; i++) {\n        if (strstr(strs[i], substr) != NULL) {\n            if (count > 0) printf(\" \");\n            printf(\"%s\", strs[i]);\n            count++;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    char substr[100];\n    scanf(\"%d %s\", &n, substr);\n    char strs[n][100];\n    for (int i = 0; i < n; i++) scanf(\"%s\", strs[i]);\n    filter_strings(strs, n, substr);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "find_matching",
+          "code": "void find_matching(char words[][100], int count, char *pattern) {\n    int found = 0;\n    for (int i = 0; i < count; i++) {\n        if (strstr(words[i], pattern)) {\n            if (found > 0) printf(\" \");\n            printf(\"%s\", words[i]);\n            found++;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num;\n    char target[100];\n    scanf(\"%d %s\", &num, target);\n    char data[num][100];\n    for (int i = 0; i < num; i++) scanf(\"%s\", data[i]);\n    find_matching(data, num, target);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ]
+}

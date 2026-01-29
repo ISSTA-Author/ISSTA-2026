@@ -1,0 +1,124 @@
+{
+  "problem_id": "119_match_parens",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "can_match_parens",
+          "code": "int can_match_parens(char *s1, char *s2) {\n    char combined[2000];\n    strcpy(combined, s1);\n    strcat(combined, s2);\n    int balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    if (balance != 0) return 0;\n    strcpy(combined, s2);\n    strcat(combined, s1);\n    balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    return balance == 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s1[1000], s2[1000];\n    scanf(\"%s %s\", s1, s2);\n    if (can_match_parens(s1, s2)) {\n        printf(\"Yes\\n\");\n    } else {\n        printf(\"No\\n\");\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "can_match_parens",
+          "code": "int can_match_parens(char *s1, char *s2) {\n    char combined[2000];\n    strcpy(combined, s1);\n    strcat(combined, s2);\n    int balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    if (balance != 0) return 0;\n    strcpy(combined, s2);\n    strcat(combined, s1);\n    balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    return balance == 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s1[1000], s2[1000];\n    scanf(\"%s %s\", s1, s2);\n    if (can_match_parens(s1, s2)) {\n        printf(\"Yes\\n\");\n    } else {\n        printf(\"No\\n\");\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "can_match_parens",
+          "code": "int can_match_parens(char *s1, char *s2) {\n    char combined[2000];\n    strcpy(combined, s1);\n    strcat(combined, s2);\n    int balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    if (balance != 0) return 0;\n    strcpy(combined, s2);\n    strcat(combined, s1);\n    balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    return balance == 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s1[1000], s2[1000];\n    scanf(\"%s %s\", s1, s2);\n    if (can_match_parens(s1, s2)) {\n        printf(\"Yes\\n\");\n    } else {\n        printf(\"No\\n\");\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "can_match_parens",
+          "code": "int can_match_parens(char *s1, char *s2) {\n    char combined[2000];\n    strcpy(combined, s1);\n    strcat(combined, s2);\n    int balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    if (balance != 0) return 0;\n    strcpy(combined, s2);\n    strcat(combined, s1);\n    balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    return balance == 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s1[1000], s2[1000];\n    scanf(\"%s %s\", s1, s2);\n    if (can_match_parens(s1, s2)) {\n        printf(\"Yes\\n\");\n    } else {\n        printf(\"No\\n\");\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "can_match_parens",
+          "code": "int can_match_parens(char *s1, char *s2) {\n    char combined[2000];\n    strcpy(combined, s1);\n    strcat(combined, s2);\n    int balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    if (balance != 0) return 0;\n    strcpy(combined, s2);\n    strcat(combined, s1);\n    balance = 0;\n    for (int i = 0; combined[i]; i++) {\n        if (combined[i] == '(') balance++;\n        else if (combined[i] == ')') balance--;\n        if (balance < 0) return 0;\n    }\n    return balance == 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s1[1000], s2[1000];\n    scanf(\"%s %s\", s1, s2);\n    if (can_match_parens(s1, s2)) {\n        printf(\"Yes\\n\");\n    } else {\n        printf(\"No\\n\");\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>",
+    "<string.h>"
+  ]
+}

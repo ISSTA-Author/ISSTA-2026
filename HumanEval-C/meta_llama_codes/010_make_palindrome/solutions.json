@@ -1,0 +1,148 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "find_palindrome_suffix_len",
+          "code": "int find_palindrome_suffix_len(char *s, int len) {\n    for (int i = 0; i < len; i++) {\n        int l = i, r = len - 1;\n        int is_palindrome = 1;\n        while (l < r) {\n            if (s[l] != s[len - 1 - (r - l)]) {\n                is_palindrome = 0;\n                break;\n            }\n            l++;\n        }\n        if (is_palindrome || l >= r) {\n            return len - i;\n        }\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    int suffix_len = find_palindrome_suffix_len(s, len);\n    printf(\"%s\", s);\n    for (int i = suffix_len; i < len; i++) {\n        printf(\"%c\", s[len - 1 - i]);\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "find_palindrome_suffix_len",
+          "code": "int find_palindrome_suffix_len(char *s, int len) {\n    for (int i = 0; i < len; i++) {\n        int l = i, r = len - 1;\n        int is_palindrome = 1;\n        while (l < r) {\n            if (s[l] != s[len - 1 - (r - l)]) {\n                is_palindrome = 0;\n                break;\n            }\n            l++;\n        }\n        if (is_palindrome || l >= r) {\n            return len - i;\n        }\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    int suffix_len = find_palindrome_suffix_len(s, len);\n    printf(\"%s\", s);\n    for (int i = suffix_len; i < len; i++) {\n        printf(\"%c\", s[len - 1 - i]);\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "find_palindrome_suffix_len",
+          "code": "int find_palindrome_suffix_len(char *s, int len) {\n    for (int i = 0; i < len; i++) {\n        int l = i, r = len - 1;\n        int is_palindrome = 1;\n        while (l < r) {\n            if (s[l] != s[len - 1 - (r - l)]) {\n                is_palindrome = 0;\n                break;\n            }\n            l++;\n        }\n        if (is_palindrome || l >= r) {\n            return len - i;\n        }\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    int suffix_len = find_palindrome_suffix_len(s, len);\n    printf(\"%s\", s);\n    for (int i = suffix_len; i < len; i++) {\n        printf(\"%c\", s[len - 1 - i]);\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "find_palindrome_suffix_len",
+          "code": "int find_palindrome_suffix_len(char *s, int len) {\n    for (int i = 0; i < len; i++) {\n        int l = i, r = len - 1;\n        int is_palindrome = 1;\n        while (l < r) {\n            if (s[l] != s[len - 1 - (r - l)]) {\n                is_palindrome = 0;\n                break;\n            }\n            l++;\n        }\n        if (is_palindrome || l >= r) {\n            return len - i;\n        }\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    int suffix_len = find_palindrome_suffix_len(s, len);\n    printf(\"%s\", s);\n    for (int i = suffix_len; i < len; i++) {\n        printf(\"%c\", s[len - 1 - i]);\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "find_palindrome_suffix_len",
+          "code": "int find_palindrome_suffix_len(char *s, int len) {\n    for (int i = 0; i < len; i++) {\n        int l = i, r = len - 1;\n        int is_palindrome = 1;\n        while (l < r) {\n            if (s[l] != s[len - 1 - (r - l)]) {\n                is_palindrome = 0;\n                break;\n            }\n            l++;\n        }\n        if (is_palindrome || l >= r) {\n            return len - i;\n        }\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    int suffix_len = find_palindrome_suffix_len(s, len);\n    printf(\"%s\", s);\n    for (int i = suffix_len; i < len; i++) {\n        printf(\"%c\", s[len - 1 - i]);\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ],
+  "global_includes": [],
+  "tests": {
+    "clause_tests": {},
+    "program_tests": [
+      {
+        "test_id": "test_0",
+        "input": "\n",
+        "expected": "\n"
+      },
+      {
+        "test_id": "test_1",
+        "input": "cat\n",
+        "expected": "catac\n"
+      },
+      {
+        "test_id": "test_2",
+        "input": "cata\n",
+        "expected": "catac\n"
+      }
+    ]
+  },
+  "merge_settings": {
+    "consensus_threshold": 0.6,
+    "max_rounds": 3
+  },
+  "includes": [
+    "<stdio.h>",
+    "<string.h>"
+  ]
+}

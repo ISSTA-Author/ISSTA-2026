@@ -1,0 +1,89 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "main_prog1",
+          "code": "int compare_int(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}\n\nvoid maximum(int n, int k, int arr[], int *result) {\n    qsort(arr, n, sizeof(int), compare_int);\n    for (int i = 0; i < k; i++) {\n        result[i] = arr[n - k + i];\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    char line[10000];\n    scanf(\" %[^\\n]\", line);\n    \n    int arr[1000], arr_size = 0;\n    char *token = strtok(line, \" \");\n    while (token != NULL) {\n        arr[arr_size++] = atoi(token);\n        token = strtok(NULL, \" \");\n    }\n    \n    int k;\n    scanf(\"%d\", &k);\n    \n    int result[k];\n    maximum(arr_size, k, arr, result);\n    \n    for (int i = 0; i < k; i++) {\n        printf(\"%d\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "main_prog2",
+          "code": "int compare_int(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}\n\nvoid maximum(int n, int k, int arr[], int *result) {\n    qsort(arr, n, sizeof(int), compare_int);\n    for (int i = 0; i < k; i++) {\n        result[i] = arr[n - k + i];\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    char line[10000];\n    scanf(\" %[^\\n]\", line);\n    \n    int arr[1000], arr_size = 0;\n    char *token = strtok(line, \" \");\n    while (token != NULL) {\n        arr[arr_size++] = atoi(token);\n        token = strtok(NULL, \" \");\n    }\n    \n    int k;\n    scanf(\"%d\", &k);\n    \n    int result[k];\n    maximum(arr_size, k, arr, result);\n    \n    for (int i = 0; i < k; i++) {\n        printf(\"%d\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "main_prog3",
+          "code": "int compare_int(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}\n\nvoid maximum(int n, int k, int arr[], int *result) {\n    qsort(arr, n, sizeof(int), compare_int);\n    for (int i = 0; i < k; i++) {\n        result[i] = arr[n - k + i];\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    char line[10000];\n    scanf(\" %[^\\n]\", line);\n    \n    int arr[1000], arr_size = 0;\n    char *token = strtok(line, \" \");\n    while (token != NULL) {\n        arr[arr_size++] = atoi(token);\n        token = strtok(NULL, \" \");\n    }\n    \n    int k;\n    scanf(\"%d\", &k);\n    \n    int result[k];\n    maximum(arr_size, k, arr, result);\n    \n    for (int i = 0; i < k; i++) {\n        printf(\"%d\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "main_prog4",
+          "code": "int compare_int(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}\n\nvoid maximum(int n, int k, int arr[], int *result) {\n    qsort(arr, n, sizeof(int), compare_int);\n    for (int i = 0; i < k; i++) {\n        result[i] = arr[n - k + i];\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    char line[10000];\n    scanf(\" %[^\\n]\", line);\n    \n    int arr[1000], arr_size = 0;\n    char *token = strtok(line, \" \");\n    while (token != NULL) {\n        arr[arr_size++] = atoi(token);\n        token = strtok(NULL, \" \");\n    }\n    \n    int k;\n    scanf(\"%d\", &k);\n    \n    int result[k];\n    maximum(arr_size, k, arr, result);\n    \n    for (int i = 0; i < k; i++) {\n        printf(\"%d\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "main_prog5",
+          "code": "int compare_int(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}\n\nvoid maximum(int n, int k, int arr[], int *result) {\n    qsort(arr, n, sizeof(int), compare_int);\n    for (int i = 0; i < k; i++) {\n        result[i] = arr[n - k + i];\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    char line[10000];\n    scanf(\" %[^\\n]\", line);\n    \n    int arr[1000], arr_size = 0;\n    char *token = strtok(line, \" \");\n    while (token != NULL) {\n        arr[arr_size++] = atoi(token);\n        token = strtok(NULL, \" \");\n    }\n    \n    int k;\n    scanf(\"%d\", &k);\n    \n    int result[k];\n    maximum(arr_size, k, arr, result);\n    \n    for (int i = 0; i < k; i++) {\n        printf(\"%d\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

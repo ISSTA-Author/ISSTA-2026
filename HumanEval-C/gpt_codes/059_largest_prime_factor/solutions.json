@@ -1,0 +1,19 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Check if prime",
+      "code": "int is_prime_helper(int n) {\n    if (n < 2) return 0;\n    for (int i = 2; i * i <= n; i++) {\n        if (n % i == 0) return 0;\n    }\n    return 1;\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Find largest prime factor",
+      "code": "int largest_prime_factor(int n) {\n    int largest = -1;\n    for (int i = 2; i <= n; i++) {\n        if (n % i == 0 && is_prime_helper(i)) {\n            largest = i;\n        }\n    }\n    return largest;\n}"
+    },
+    {
+      "clause_id": 3,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    printf(\"%d\\n\", largest_prime_factor(n));\n    return 0;\n}"
+    }
+  ]
+}

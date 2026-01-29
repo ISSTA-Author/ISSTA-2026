@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "filter_ints",
+          "code": "void filter_ints(char strs[][100], int n) {\n    int first = 1;\n    for (int i = 0; i < n; i++) {\n        int is_int = 1;\n        for (int j = 0; strs[i][j]; j++) {\n            if ((strs[i][j] < '0' || strs[i][j] > '9') && strs[i][j] != '-') {\n                is_int = 0;\n                break;\n            }\n        }\n        if (is_int && strs[i][0]) {\n            if (!first) printf(\" \");\n            printf(\"%s\", strs[i]);\n            first = 0;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    char strs[n][100];\n    for (int i = 0; i < n; i++) scanf(\"%s\", strs[i]);\n    filter_ints(strs, n);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "get_integers",
+          "code": "void get_integers(char items[][100], int count) {\n    int found = 0;\n    for (int i = 0; i < count; i++) {\n        int valid = 1;\n        for (int j = 0; items[i][j]; j++) {\n            if ((items[i][j] < '0' || items[i][j] > '9') && items[i][j] != '-') {\n                valid = 0;\n                break;\n            }\n        }\n        if (valid && items[i][0]) {\n            if (found > 0) printf(\" \");\n            printf(\"%s\", items[i]);\n            found++;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num;\n    scanf(\"%d\", &num);\n    char data[num][100];\n    for (int i = 0; i < num; i++) scanf(\"%s\", data[i]);\n    get_integers(data, num);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

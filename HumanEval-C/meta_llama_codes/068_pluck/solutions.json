@@ -1,0 +1,118 @@
+{
+  "problem_id": "068_pluck",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "find_smallest_even",
+          "code": "void find_smallest_even(int *arr, int n, int *min_val, int *min_idx) {\n    *min_val = -1;\n    *min_idx = -1;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] % 2 == 0) {\n            if (*min_val == -1 || arr[i] < *min_val) {\n                *min_val = arr[i];\n                *min_idx = i;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int min_val, min_idx;\n    find_smallest_even(arr, n, &min_val, &min_idx);\n    if (min_val == -1) {\n        printf(\"[]\\n\");\n    } else {\n        printf(\"[%d %d]\\n\", min_val, min_idx);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "find_smallest_even",
+          "code": "void find_smallest_even(int *arr, int n, int *min_val, int *min_idx) {\n    *min_val = -1;\n    *min_idx = -1;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] % 2 == 0) {\n            if (*min_val == -1 || arr[i] < *min_val) {\n                *min_val = arr[i];\n                *min_idx = i;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int min_val, min_idx;\n    find_smallest_even(arr, n, &min_val, &min_idx);\n    if (min_val == -1) {\n        printf(\"[]\\n\");\n    } else {\n        printf(\"[%d %d]\\n\", min_val, min_idx);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "find_smallest_even",
+          "code": "void find_smallest_even(int *arr, int n, int *min_val, int *min_idx) {\n    *min_val = -1;\n    *min_idx = -1;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] % 2 == 0) {\n            if (*min_val == -1 || arr[i] < *min_val) {\n                *min_val = arr[i];\n                *min_idx = i;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int min_val, min_idx;\n    find_smallest_even(arr, n, &min_val, &min_idx);\n    if (min_val == -1) {\n        printf(\"[]\\n\");\n    } else {\n        printf(\"[%d %d]\\n\", min_val, min_idx);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "find_smallest_even",
+          "code": "void find_smallest_even(int *arr, int n, int *min_val, int *min_idx) {\n    *min_val = -1;\n    *min_idx = -1;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] % 2 == 0) {\n            if (*min_val == -1 || arr[i] < *min_val) {\n                *min_val = arr[i];\n                *min_idx = i;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int min_val, min_idx;\n    find_smallest_even(arr, n, &min_val, &min_idx);\n    if (min_val == -1) {\n        printf(\"[]\\n\");\n    } else {\n        printf(\"[%d %d]\\n\", min_val, min_idx);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "find_smallest_even",
+          "code": "void find_smallest_even(int *arr, int n, int *min_val, int *min_idx) {\n    *min_val = -1;\n    *min_idx = -1;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] % 2 == 0) {\n            if (*min_val == -1 || arr[i] < *min_val) {\n                *min_val = arr[i];\n                *min_idx = i;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int min_val, min_idx;\n    find_smallest_even(arr, n, &min_val, &min_idx);\n    if (min_val == -1) {\n        printf(\"[]\\n\");\n    } else {\n        printf(\"[%d %d]\\n\", min_val, min_idx);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>"
+  ]
+}

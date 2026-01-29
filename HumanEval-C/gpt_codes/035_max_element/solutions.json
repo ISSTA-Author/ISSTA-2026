@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "max_element",
+          "code": "int max_element(int *arr, int n) {\n    int max_val = arr[0];\n    for (int i = 1; i < n; i++) {\n        if (arr[i] > max_val) max_val = arr[i];\n    }\n    return max_val;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    printf(\"%d\\n\", max_element(arr, n));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "find_max",
+          "code": "int find_max(int *nums, int size) {\n    int maximum = nums[0];\n    for (int i = 1; i < size; i++) {\n        if (nums[i] > maximum) maximum = nums[i];\n    }\n    return maximum;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int count;\n    scanf(\"%d\", &count);\n    int data[count];\n    for (int i = 0; i < count; i++) scanf(\"%d\", &data[i]);\n    printf(\"%d\\n\", find_max(data, count));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

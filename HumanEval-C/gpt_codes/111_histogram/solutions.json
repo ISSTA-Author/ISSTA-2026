@@ -1,0 +1,139 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "histogram",
+          "code": "void histogram(const char *test, char result[][100], int *result_size) {\n    int count[256] = {0};\n    int max_count = 0;\n    char words[100][100];\n    int word_count = 0;\n    \n    char temp[1000];\n    strcpy(temp, test);\n    \n    char *token = strtok(temp, \" \");\n    while (token != NULL) {\n        strcpy(words[word_count++], token);\n        count[(int)token[0]]++;\n        if (count[(int)token[0]] > max_count) {\n            max_count = count[(int)token[0]];\n        }\n        token = strtok(NULL, \" \");\n    }\n    \n    *result_size = 0;\n    for (int i = 0; i < word_count; i++) {\n        if (count[(int)words[i][0]] == max_count) {\n            int already_added = 0;\n            for (int j = 0; j < *result_size; j++) {\n                if (strcmp(result[j], words[i]) == 0) {\n                    already_added = 1;\n                    break;\n                }\n            }\n            if (!already_added) {\n                sprintf(result[*result_size], \"%s:%d\", words[i], max_count);\n                (*result_size)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char test[10000];\n    fgets(test, sizeof(test), stdin);\n    test[strcspn(test, \"\\n\")] = 0;\n    \n    if (strlen(test) == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    \n    char result[100][100];\n    int result_size;\n    histogram(test, result, &result_size);\n    \n    for (int i = 0; i < result_size; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_size - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "histogram",
+          "code": "void histogram(const char *test, char result[][100], int *result_size) {\n    int count[256] = {0};\n    int max_count = 0;\n    char words[100][100];\n    int word_count = 0;\n    \n    char temp[1000];\n    strcpy(temp, test);\n    \n    char *token = strtok(temp, \" \");\n    while (token != NULL) {\n        strcpy(words[word_count++], token);\n        count[(int)token[0]]++;\n        if (count[(int)token[0]] > max_count) {\n            max_count = count[(int)token[0]];\n        }\n        token = strtok(NULL, \" \");\n    }\n    \n    *result_size = 0;\n    for (int i = 0; i < word_count; i++) {\n        if (count[(int)words[i][0]] == max_count) {\n            int already_added = 0;\n            for (int j = 0; j < *result_size; j++) {\n                if (strcmp(result[j], words[i]) == 0) {\n                    already_added = 1;\n                    break;\n                }\n            }\n            if (!already_added) {\n                sprintf(result[*result_size], \"%s:%d\", words[i], max_count);\n                (*result_size)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char test[10000];\n    fgets(test, sizeof(test), stdin);\n    test[strcspn(test, \"\\n\")] = 0;\n    \n    if (strlen(test) == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    \n    char result[100][100];\n    int result_size;\n    histogram(test, result, &result_size);\n    \n    for (int i = 0; i < result_size; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_size - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "histogram",
+          "code": "void histogram(const char *test, char result[][100], int *result_size) {\n    int count[256] = {0};\n    int max_count = 0;\n    char words[100][100];\n    int word_count = 0;\n    \n    char temp[1000];\n    strcpy(temp, test);\n    \n    char *token = strtok(temp, \" \");\n    while (token != NULL) {\n        strcpy(words[word_count++], token);\n        count[(int)token[0]]++;\n        if (count[(int)token[0]] > max_count) {\n            max_count = count[(int)token[0]];\n        }\n        token = strtok(NULL, \" \");\n    }\n    \n    *result_size = 0;\n    for (int i = 0; i < word_count; i++) {\n        if (count[(int)words[i][0]] == max_count) {\n            int already_added = 0;\n            for (int j = 0; j < *result_size; j++) {\n                if (strcmp(result[j], words[i]) == 0) {\n                    already_added = 1;\n                    break;\n                }\n            }\n            if (!already_added) {\n                sprintf(result[*result_size], \"%s:%d\", words[i], max_count);\n                (*result_size)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char test[10000];\n    fgets(test, sizeof(test), stdin);\n    test[strcspn(test, \"\\n\")] = 0;\n    \n    if (strlen(test) == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    \n    char result[100][100];\n    int result_size;\n    histogram(test, result, &result_size);\n    \n    for (int i = 0; i < result_size; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_size - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "histogram",
+          "code": "void histogram(const char *test, char result[][100], int *result_size) {\n    int count[256] = {0};\n    int max_count = 0;\n    char words[100][100];\n    int word_count = 0;\n    \n    char temp[1000];\n    strcpy(temp, test);\n    \n    char *token = strtok(temp, \" \");\n    while (token != NULL) {\n        strcpy(words[word_count++], token);\n        count[(int)token[0]]++;\n        if (count[(int)token[0]] > max_count) {\n            max_count = count[(int)token[0]];\n        }\n        token = strtok(NULL, \" \");\n    }\n    \n    *result_size = 0;\n    for (int i = 0; i < word_count; i++) {\n        if (count[(int)words[i][0]] == max_count) {\n            int already_added = 0;\n            for (int j = 0; j < *result_size; j++) {\n                if (strcmp(result[j], words[i]) == 0) {\n                    already_added = 1;\n                    break;\n                }\n            }\n            if (!already_added) {\n                sprintf(result[*result_size], \"%s:%d\", words[i], max_count);\n                (*result_size)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char test[10000];\n    fgets(test, sizeof(test), stdin);\n    test[strcspn(test, \"\\n\")] = 0;\n    \n    if (strlen(test) == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    \n    char result[100][100];\n    int result_size;\n    histogram(test, result, &result_size);\n    \n    for (int i = 0; i < result_size; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_size - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "histogram",
+          "code": "void histogram(const char *test, char result[][100], int *result_size) {\n    int count[256] = {0};\n    int max_count = 0;\n    char words[100][100];\n    int word_count = 0;\n    \n    char temp[1000];\n    strcpy(temp, test);\n    \n    char *token = strtok(temp, \" \");\n    while (token != NULL) {\n        strcpy(words[word_count++], token);\n        count[(int)token[0]]++;\n        if (count[(int)token[0]] > max_count) {\n            max_count = count[(int)token[0]];\n        }\n        token = strtok(NULL, \" \");\n    }\n    \n    *result_size = 0;\n    for (int i = 0; i < word_count; i++) {\n        if (count[(int)words[i][0]] == max_count) {\n            int already_added = 0;\n            for (int j = 0; j < *result_size; j++) {\n                if (strcmp(result[j], words[i]) == 0) {\n                    already_added = 1;\n                    break;\n                }\n            }\n            if (!already_added) {\n                sprintf(result[*result_size], \"%s:%d\", words[i], max_count);\n                (*result_size)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char test[10000];\n    fgets(test, sizeof(test), stdin);\n    test[strcspn(test, \"\\n\")] = 0;\n    \n    if (strlen(test) == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    \n    char result[100][100];\n    int result_size;\n    histogram(test, result, &result_size);\n    \n    for (int i = 0; i < result_size; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_size - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

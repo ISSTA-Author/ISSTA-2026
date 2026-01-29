@@ -1,0 +1,124 @@
+{
+  "problem_id": "074_total_match",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "total_length_compare",
+          "code": "int total_length_compare(char strs1[][1000], int n1, char strs2[][1000], int n2) {\n    int len1 = 0, len2 = 0;\n    for (int i = 0; i < n1; i++) {\n        len1 += strlen(strs1[i]);\n    }\n    for (int i = 0; i < n2; i++) {\n        len2 += strlen(strs2[i]);\n    }\n    return len1 <= len2 ? 1 : 2;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n1, n2;\n    scanf(\"%d\", &n1);\n    getchar();\n    char strs1[n1][1000];\n    for (int i = 0; i < n1; i++) {\n        fgets(strs1[i], sizeof(strs1[i]), stdin);\n        strs1[i][strcspn(strs1[i], \"\\n\")] = 0;\n    }\n    scanf(\"%d\", &n2);\n    getchar();\n    char strs2[n2][1000];\n    for (int i = 0; i < n2; i++) {\n        fgets(strs2[i], sizeof(strs2[i]), stdin);\n        strs2[i][strcspn(strs2[i], \"\\n\")] = 0;\n    }\n    int choice = total_length_compare(strs1, n1, strs2, n2);\n    if (choice == 1) {\n        for (int i = 0; i < n1; i++) {\n            printf(\"%s\", strs1[i]);\n            if (i < n1 - 1) printf(\" \");\n        }\n    } else {\n        for (int i = 0; i < n2; i++) {\n            printf(\"%s\", strs2[i]);\n            if (i < n2 - 1) printf(\" \");\n        }\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "total_length_compare",
+          "code": "int total_length_compare(char strs1[][1000], int n1, char strs2[][1000], int n2) {\n    int len1 = 0, len2 = 0;\n    for (int i = 0; i < n1; i++) {\n        len1 += strlen(strs1[i]);\n    }\n    for (int i = 0; i < n2; i++) {\n        len2 += strlen(strs2[i]);\n    }\n    return len1 <= len2 ? 1 : 2;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n1, n2;\n    scanf(\"%d\", &n1);\n    getchar();\n    char strs1[n1][1000];\n    for (int i = 0; i < n1; i++) {\n        fgets(strs1[i], sizeof(strs1[i]), stdin);\n        strs1[i][strcspn(strs1[i], \"\\n\")] = 0;\n    }\n    scanf(\"%d\", &n2);\n    getchar();\n    char strs2[n2][1000];\n    for (int i = 0; i < n2; i++) {\n        fgets(strs2[i], sizeof(strs2[i]), stdin);\n        strs2[i][strcspn(strs2[i], \"\\n\")] = 0;\n    }\n    int choice = total_length_compare(strs1, n1, strs2, n2);\n    if (choice == 1) {\n        for (int i = 0; i < n1; i++) {\n            printf(\"%s\", strs1[i]);\n            if (i < n1 - 1) printf(\" \");\n        }\n    } else {\n        for (int i = 0; i < n2; i++) {\n            printf(\"%s\", strs2[i]);\n            if (i < n2 - 1) printf(\" \");\n        }\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "total_length_compare",
+          "code": "int total_length_compare(char strs1[][1000], int n1, char strs2[][1000], int n2) {\n    int len1 = 0, len2 = 0;\n    for (int i = 0; i < n1; i++) {\n        len1 += strlen(strs1[i]);\n    }\n    for (int i = 0; i < n2; i++) {\n        len2 += strlen(strs2[i]);\n    }\n    return len1 <= len2 ? 1 : 2;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n1, n2;\n    scanf(\"%d\", &n1);\n    getchar();\n    char strs1[n1][1000];\n    for (int i = 0; i < n1; i++) {\n        fgets(strs1[i], sizeof(strs1[i]), stdin);\n        strs1[i][strcspn(strs1[i], \"\\n\")] = 0;\n    }\n    scanf(\"%d\", &n2);\n    getchar();\n    char strs2[n2][1000];\n    for (int i = 0; i < n2; i++) {\n        fgets(strs2[i], sizeof(strs2[i]), stdin);\n        strs2[i][strcspn(strs2[i], \"\\n\")] = 0;\n    }\n    int choice = total_length_compare(strs1, n1, strs2, n2);\n    if (choice == 1) {\n        for (int i = 0; i < n1; i++) {\n            printf(\"%s\", strs1[i]);\n            if (i < n1 - 1) printf(\" \");\n        }\n    } else {\n        for (int i = 0; i < n2; i++) {\n            printf(\"%s\", strs2[i]);\n            if (i < n2 - 1) printf(\" \");\n        }\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "total_length_compare",
+          "code": "int total_length_compare(char strs1[][1000], int n1, char strs2[][1000], int n2) {\n    int len1 = 0, len2 = 0;\n    for (int i = 0; i < n1; i++) {\n        len1 += strlen(strs1[i]);\n    }\n    for (int i = 0; i < n2; i++) {\n        len2 += strlen(strs2[i]);\n    }\n    return len1 <= len2 ? 1 : 2;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n1, n2;\n    scanf(\"%d\", &n1);\n    getchar();\n    char strs1[n1][1000];\n    for (int i = 0; i < n1; i++) {\n        fgets(strs1[i], sizeof(strs1[i]), stdin);\n        strs1[i][strcspn(strs1[i], \"\\n\")] = 0;\n    }\n    scanf(\"%d\", &n2);\n    getchar();\n    char strs2[n2][1000];\n    for (int i = 0; i < n2; i++) {\n        fgets(strs2[i], sizeof(strs2[i]), stdin);\n        strs2[i][strcspn(strs2[i], \"\\n\")] = 0;\n    }\n    int choice = total_length_compare(strs1, n1, strs2, n2);\n    if (choice == 1) {\n        for (int i = 0; i < n1; i++) {\n            printf(\"%s\", strs1[i]);\n            if (i < n1 - 1) printf(\" \");\n        }\n    } else {\n        for (int i = 0; i < n2; i++) {\n            printf(\"%s\", strs2[i]);\n            if (i < n2 - 1) printf(\" \");\n        }\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "total_length_compare",
+          "code": "int total_length_compare(char strs1[][1000], int n1, char strs2[][1000], int n2) {\n    int len1 = 0, len2 = 0;\n    for (int i = 0; i < n1; i++) {\n        len1 += strlen(strs1[i]);\n    }\n    for (int i = 0; i < n2; i++) {\n        len2 += strlen(strs2[i]);\n    }\n    return len1 <= len2 ? 1 : 2;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n1, n2;\n    scanf(\"%d\", &n1);\n    getchar();\n    char strs1[n1][1000];\n    for (int i = 0; i < n1; i++) {\n        fgets(strs1[i], sizeof(strs1[i]), stdin);\n        strs1[i][strcspn(strs1[i], \"\\n\")] = 0;\n    }\n    scanf(\"%d\", &n2);\n    getchar();\n    char strs2[n2][1000];\n    for (int i = 0; i < n2; i++) {\n        fgets(strs2[i], sizeof(strs2[i]), stdin);\n        strs2[i][strcspn(strs2[i], \"\\n\")] = 0;\n    }\n    int choice = total_length_compare(strs1, n1, strs2, n2);\n    if (choice == 1) {\n        for (int i = 0; i < n1; i++) {\n            printf(\"%s\", strs1[i]);\n            if (i < n1 - 1) printf(\" \");\n        }\n    } else {\n        for (int i = 0; i < n2; i++) {\n            printf(\"%s\", strs2[i]);\n            if (i < n2 - 1) printf(\" \");\n        }\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>",
+    "<string.h>"
+  ]
+}

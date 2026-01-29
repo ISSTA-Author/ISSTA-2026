@@ -1,0 +1,75 @@
+{
+  "problem_id": "092_any_int",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "signature": "int main(void)",
+          "code": "int main(void) {\n    double x, y, z;\n    scanf(\"%lf %lf %lf\", &x, &y, &z);\n    int xi = (int)x, yi = (int)y, zi = (int)z;\n    if (x != xi || y != yi || z != zi) {\n        printf(\"False\\n\");\n        return 0;\n    }\n    if (xi + yi == zi || xi + zi == yi || yi + zi == xi) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    return 0;\n}"
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "signature": "int main(void)",
+          "code": "int main(void) {\n    double a, b, c;\n    scanf(\"%lf %lf %lf\", &a, &b, &c);\n    int ai = (int)a, bi = (int)b, ci = (int)c;\n    if (a != ai || b != bi || c != ci) {\n        printf(\"False\\n\");\n        return 0;\n    }\n    if (ai + bi == ci || ai + ci == bi || bi + ci == ai) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    return 0;\n}"
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "signature": "int main(void)",
+          "code": "int main(void) {\n    double p, q, r;\n    scanf(\"%lf %lf %lf\", &p, &q, &r);\n    int pi = (int)p, qi = (int)q, ri = (int)r;\n    if (p != pi || q != qi || r != ri) {\n        printf(\"False\\n\");\n        return 0;\n    }\n    printf(\"%s\\n\", (pi + qi == ri || pi + ri == qi || qi + ri == pi) ? \"True\" : \"False\");\n    return 0;\n}"
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "signature": "int main(void)",
+          "code": "int main(void) {\n    double v1, v2, v3;\n    scanf(\"%lf %lf %lf\", &v1, &v2, &v3);\n    int i1 = (int)v1, i2 = (int)v2, i3 = (int)v3;\n    if (v1 != i1 || v2 != i2 || v3 != i3) {\n        printf(\"False\\n\");\n        return 0;\n    }\n    printf(\"%s\\n\", (i1 + i2 == i3 || i1 + i3 == i2 || i2 + i3 == i1) ? \"True\" : \"False\");\n    return 0;\n}"
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "signature": "int main(void)",
+          "code": "int main(void) {\n    double n1, n2, n3;\n    scanf(\"%lf %lf %lf\", &n1, &n2, &n3);\n    int int1 = (int)n1, int2 = (int)n2, int3 = (int)n3;\n    if (n1 != int1 || n2 != int2 || n3 != int3) {\n        printf(\"False\\n\");\n    } else if (int1 + int2 == int3 || int1 + int3 == int2 || int2 + int3 == int1) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    return 0;\n}"
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    }
+  ]
+}

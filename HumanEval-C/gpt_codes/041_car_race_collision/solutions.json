@@ -1,0 +1,14 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Calculate collision count",
+      "code": "int car_race_collision(int n) {\n    return n * n;\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    printf(\"%d\\n\", car_race_collision(n));\n    return 0;\n}"
+    }
+  ]
+}

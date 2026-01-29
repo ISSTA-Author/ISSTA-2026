@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "sort_third",
+          "code": "void sort_third(int *arr, int n) {\n    for (int i = 0; i < n; i += 3) {\n        for (int j = i+3; j < n; j += 3) {\n            if (arr[i] > arr[j]) {\n                int temp = arr[i];\n                arr[i] = arr[j];\n                arr[j] = temp;\n            }\n        }\n    }\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\", arr[i]);\n        if (i < n-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    sort_third(arr, n);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "sort_every_third",
+          "code": "void sort_every_third(int *data, int size) {\n    for (int i = 0; i < size; i += 3) {\n        for (int j = i+3; j < size; j += 3) {\n            if (data[i] > data[j]) {\n                int tmp = data[i];\n                data[i] = data[j];\n                data[j] = tmp;\n            }\n        }\n    }\n    for (int i = 0; i < size; i++) {\n        printf(\"%d\", data[i]);\n        if (i < size-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int count;\n    scanf(\"%d\", &count);\n    int nums[count];\n    for (int i = 0; i < count; i++) scanf(\"%d\", &nums[i]);\n    sort_every_third(nums, count);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

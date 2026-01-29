@@ -1,0 +1,124 @@
+{
+  "problem_id": "113_odd_count",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits_in_strings",
+          "code": "void count_odd_digits_in_strings(char arr[][100], int n, char result[][100]) {\n    for (int i = 0; i < n; i++) {\n        int count = 0;\n        for (int j = 0; arr[i][j]; j++) {\n            if (arr[i][j] >= '0' && arr[i][j] <= '9') {\n                int digit = arr[i][j] - '0';\n                if (digit % 2 == 1) {\n                    count++;\n                }\n            }\n        }\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, i, count, i);\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    char arr[n][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", arr[i]);\n    }\n    char result[n][100];\n    count_odd_digits_in_strings(arr, n, result);\n    for (int i = 0; i < n; i++) {\n        printf(\"%s\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits_in_strings",
+          "code": "void count_odd_digits_in_strings(char arr[][100], int n, char result[][100]) {\n    for (int i = 0; i < n; i++) {\n        int count = 0;\n        for (int j = 0; arr[i][j]; j++) {\n            if (arr[i][j] >= '0' && arr[i][j] <= '9') {\n                int digit = arr[i][j] - '0';\n                if (digit % 2 == 1) {\n                    count++;\n                }\n            }\n        }\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, i, count, i);\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    char arr[n][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", arr[i]);\n    }\n    char result[n][100];\n    count_odd_digits_in_strings(arr, n, result);\n    for (int i = 0; i < n; i++) {\n        printf(\"%s\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits_in_strings",
+          "code": "void count_odd_digits_in_strings(char arr[][100], int n, char result[][100]) {\n    for (int i = 0; i < n; i++) {\n        int count = 0;\n        for (int j = 0; arr[i][j]; j++) {\n            if (arr[i][j] >= '0' && arr[i][j] <= '9') {\n                int digit = arr[i][j] - '0';\n                if (digit % 2 == 1) {\n                    count++;\n                }\n            }\n        }\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, i, count, i);\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    char arr[n][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", arr[i]);\n    }\n    char result[n][100];\n    count_odd_digits_in_strings(arr, n, result);\n    for (int i = 0; i < n; i++) {\n        printf(\"%s\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits_in_strings",
+          "code": "void count_odd_digits_in_strings(char arr[][100], int n, char result[][100]) {\n    for (int i = 0; i < n; i++) {\n        int count = 0;\n        for (int j = 0; arr[i][j]; j++) {\n            if (arr[i][j] >= '0' && arr[i][j] <= '9') {\n                int digit = arr[i][j] - '0';\n                if (digit % 2 == 1) {\n                    count++;\n                }\n            }\n        }\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, i, count, i);\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    char arr[n][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", arr[i]);\n    }\n    char result[n][100];\n    count_odd_digits_in_strings(arr, n, result);\n    for (int i = 0; i < n; i++) {\n        printf(\"%s\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits_in_strings",
+          "code": "void count_odd_digits_in_strings(char arr[][100], int n, char result[][100]) {\n    for (int i = 0; i < n; i++) {\n        int count = 0;\n        for (int j = 0; arr[i][j]; j++) {\n            if (arr[i][j] >= '0' && arr[i][j] <= '9') {\n                int digit = arr[i][j] - '0';\n                if (digit % 2 == 1) {\n                    count++;\n                }\n            }\n        }\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, i, count, i);\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    char arr[n][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", arr[i]);\n    }\n    char result[n][100];\n    count_odd_digits_in_strings(arr, n, result);\n    for (int i = 0; i < n; i++) {\n        printf(\"%s\\n\", result[i]);\n    }\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>",
+    "<string.h>"
+  ]
+}

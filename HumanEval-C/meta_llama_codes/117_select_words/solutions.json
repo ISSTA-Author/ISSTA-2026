@@ -1,0 +1,125 @@
+{
+  "problem_id": "117_select_words",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "count_consonants",
+          "code": "int is_vowel(char c) {\n    c = (c >= 'a' && c <= 'z') ? c : (c + 32);\n    return (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u');\n}\n\nint count_consonants(char* word) {\n    int count = 0;\n    for (int i = 0; word[i] != '\\0'; i++) {\n        if ((word[i] >= 'a' && word[i] <= 'z') || (word[i] >= 'A' && word[i] <= 'Z')) {\n            if (!is_vowel(word[i])) {\n                count++;\n            }\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char s[10000];\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    fgets(s, 10000, stdin);\n    \n    char words[1000][100];\n    int word_count = 0;\n    int idx = 0;\n    \n    for (int i = 0; s[i] != '\\0' && s[i] != '\\n'; i++) {\n        if (s[i] == ' ') {\n            words[word_count][idx] = '\\0';\n            if (idx > 0) word_count++;\n            idx = 0;\n        } else {\n            words[word_count][idx++] = s[i];\n        }\n    }\n    if (idx > 0) {\n        words[word_count][idx] = '\\0';\n        word_count++;\n    }\n    \n    printf(\"[\");\n    int first = 1;\n    for (int i = 0; i < word_count; i++) {\n        if (count_consonants(words[i]) == n) {\n            if (!first) printf(\", \");\n            printf(\"\\\"%s\\\"\", words[i]);\n            first = 0;\n        }\n    }\n    printf(\"]\\n\");\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "count_consonants",
+          "code": "int is_vowel(char c) {\n    c = (c >= 'a' && c <= 'z') ? c : (c + 32);\n    return (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u');\n}\n\nint count_consonants(char* word) {\n    int count = 0;\n    for (int i = 0; word[i] != '\\0'; i++) {\n        if ((word[i] >= 'a' && word[i] <= 'z') || (word[i] >= 'A' && word[i] <= 'Z')) {\n            if (!is_vowel(word[i])) {\n                count++;\n            }\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char s[10000];\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    fgets(s, 10000, stdin);\n    \n    char words[1000][100];\n    int word_count = 0;\n    int idx = 0;\n    \n    for (int i = 0; s[i] != '\\0' && s[i] != '\\n'; i++) {\n        if (s[i] == ' ') {\n            words[word_count][idx] = '\\0';\n            if (idx > 0) word_count++;\n            idx = 0;\n        } else {\n            words[word_count][idx++] = s[i];\n        }\n    }\n    if (idx > 0) {\n        words[word_count][idx] = '\\0';\n        word_count++;\n    }\n    \n    printf(\"[\");\n    int first = 1;\n    for (int i = 0; i < word_count; i++) {\n        if (count_consonants(words[i]) == n) {\n            if (!first) printf(\", \");\n            printf(\"\\\"%s\\\"\", words[i]);\n            first = 0;\n        }\n    }\n    printf(\"]\\n\");\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "count_consonants",
+          "code": "int is_vowel(char c) {\n    c = (c >= 'a' && c <= 'z') ? c : (c + 32);\n    return (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u');\n}\n\nint count_consonants(char* word) {\n    int count = 0;\n    for (int i = 0; word[i] != '\\0'; i++) {\n        if ((word[i] >= 'a' && word[i] <= 'z') || (word[i] >= 'A' && word[i] <= 'Z')) {\n            if (!is_vowel(word[i])) {\n                count++;\n            }\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char s[10000];\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    fgets(s, 10000, stdin);\n    \n    char words[1000][100];\n    int word_count = 0;\n    int idx = 0;\n    \n    for (int i = 0; s[i] != '\\0' && s[i] != '\\n'; i++) {\n        if (s[i] == ' ') {\n            words[word_count][idx] = '\\0';\n            if (idx > 0) word_count++;\n            idx = 0;\n        } else {\n            words[word_count][idx++] = s[i];\n        }\n    }\n    if (idx > 0) {\n        words[word_count][idx] = '\\0';\n        word_count++;\n    }\n    \n    printf(\"[\");\n    int first = 1;\n    for (int i = 0; i < word_count; i++) {\n        if (count_consonants(words[i]) == n) {\n            if (!first) printf(\", \");\n            printf(\"\\\"%s\\\"\", words[i]);\n            first = 0;\n        }\n    }\n    printf(\"]\\n\");\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "count_consonants",
+          "code": "int is_vowel(char c) {\n    c = (c >= 'a' && c <= 'z') ? c : (c + 32);\n    return (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u');\n}\n\nint count_consonants(char* word) {\n    int count = 0;\n    for (int i = 0; word[i] != '\\0'; i++) {\n        if ((word[i] >= 'a' && word[i] <= 'z') || (word[i] >= 'A' && word[i] <= 'Z')) {\n            if (!is_vowel(word[i])) {\n                count++;\n            }\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char s[10000];\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    fgets(s, 10000, stdin);\n    \n    char words[1000][100];\n    int word_count = 0;\n    int idx = 0;\n    \n    for (int i = 0; s[i] != '\\0' && s[i] != '\\n'; i++) {\n        if (s[i] == ' ') {\n            words[word_count][idx] = '\\0';\n            if (idx > 0) word_count++;\n            idx = 0;\n        } else {\n            words[word_count][idx++] = s[i];\n        }\n    }\n    if (idx > 0) {\n        words[word_count][idx] = '\\0';\n        word_count++;\n    }\n    \n    printf(\"[\");\n    int first = 1;\n    for (int i = 0; i < word_count; i++) {\n        if (count_consonants(words[i]) == n) {\n            if (!first) printf(\", \");\n            printf(\"\\\"%s\\\"\", words[i]);\n            first = 0;\n        }\n    }\n    printf(\"]\\n\");\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "count_consonants",
+          "code": "int is_vowel(char c) {\n    c = (c >= 'a' && c <= 'z') ? c : (c + 32);\n    return (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u');\n}\n\nint count_consonants(char* word) {\n    int count = 0;\n    for (int i = 0; word[i] != '\\0'; i++) {\n        if ((word[i] >= 'a' && word[i] <= 'z') || (word[i] >= 'A' && word[i] <= 'Z')) {\n            if (!is_vowel(word[i])) {\n                count++;\n            }\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char s[10000];\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    fgets(s, 10000, stdin);\n    \n    char words[1000][100];\n    int word_count = 0;\n    int idx = 0;\n    \n    for (int i = 0; s[i] != '\\0' && s[i] != '\\n'; i++) {\n        if (s[i] == ' ') {\n            words[word_count][idx] = '\\0';\n            if (idx > 0) word_count++;\n            idx = 0;\n        } else {\n            words[word_count][idx++] = s[i];\n        }\n    }\n    if (idx > 0) {\n        words[word_count][idx] = '\\0';\n        word_count++;\n    }\n    \n    printf(\"[\");\n    int first = 1;\n    for (int i = 0; i < word_count; i++) {\n        if (count_consonants(words[i]) == n) {\n            if (!first) printf(\", \");\n            printf(\"\\\"%s\\\"\", words[i]);\n            first = 0;\n        }\n    }\n    printf(\"]\\n\");\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

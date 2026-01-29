@@ -1,0 +1,164 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "is_palindrome",
+          "code": "int is_palindrome(int n) {\n    int original = n;\n    int reversed = 0;\n    while (n > 0) {\n        reversed = reversed * 10 + n % 10;\n        n /= 10;\n    }\n    return original == reversed;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "even_odd_palindrome",
+          "code": "void even_odd_palindrome(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    \n    for (int i = 1; i <= n; i++) {\n        if (is_palindrome(i)) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    even_odd_palindrome(n, &even_count, &odd_count);\n    printf(\"(%d, %d)\\n\", even_count, odd_count);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "is_palindrome",
+          "code": "int is_palindrome(int n) {\n    int original = n;\n    int reversed = 0;\n    while (n > 0) {\n        reversed = reversed * 10 + n % 10;\n        n /= 10;\n    }\n    return original == reversed;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "even_odd_palindrome",
+          "code": "void even_odd_palindrome(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    \n    for (int i = 1; i <= n; i++) {\n        if (is_palindrome(i)) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    even_odd_palindrome(n, &even_count, &odd_count);\n    printf(\"(%d, %d)\\n\", even_count, odd_count);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "is_palindrome",
+          "code": "int is_palindrome(int n) {\n    int original = n;\n    int reversed = 0;\n    while (n > 0) {\n        reversed = reversed * 10 + n % 10;\n        n /= 10;\n    }\n    return original == reversed;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "even_odd_palindrome",
+          "code": "void even_odd_palindrome(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    \n    for (int i = 1; i <= n; i++) {\n        if (is_palindrome(i)) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    even_odd_palindrome(n, &even_count, &odd_count);\n    printf(\"(%d, %d)\\n\", even_count, odd_count);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "is_palindrome",
+          "code": "int is_palindrome(int n) {\n    int original = n;\n    int reversed = 0;\n    while (n > 0) {\n        reversed = reversed * 10 + n % 10;\n        n /= 10;\n    }\n    return original == reversed;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "even_odd_palindrome",
+          "code": "void even_odd_palindrome(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    \n    for (int i = 1; i <= n; i++) {\n        if (is_palindrome(i)) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    even_odd_palindrome(n, &even_count, &odd_count);\n    printf(\"(%d, %d)\\n\", even_count, odd_count);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "is_palindrome",
+          "code": "int is_palindrome(int n) {\n    int original = n;\n    int reversed = 0;\n    while (n > 0) {\n        reversed = reversed * 10 + n % 10;\n        n /= 10;\n    }\n    return original == reversed;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "even_odd_palindrome",
+          "code": "void even_odd_palindrome(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    \n    for (int i = 1; i <= n; i++) {\n        if (is_palindrome(i)) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    even_odd_palindrome(n, &even_count, &odd_count);\n    printf(\"(%d, %d)\\n\", even_count, odd_count);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

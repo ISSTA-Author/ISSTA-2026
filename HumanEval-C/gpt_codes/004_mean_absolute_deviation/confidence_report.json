@@ -1,0 +1,29 @@
+{
+  "clause_wise_confidence": {
+    "calculate_mean": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 2,
+        "total_programs": 2
+      }
+    },
+    "calculate_mad": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 2,
+        "total_programs": 2
+      }
+    },
+    "main": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 2,
+        "total_programs": 2
+      }
+    }
+  },
+  "overall_metrics": {
+    "average_confidence": 1.0,
+    "total_clauses": 3
+  }
+}

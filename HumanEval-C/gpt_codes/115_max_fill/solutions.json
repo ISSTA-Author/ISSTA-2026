@@ -1,0 +1,89 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "max_fill",
+          "code": "int max_fill(int n, int m, int grid[][100], int capacity) {\n    int total = 0;\n    for (int i = 0; i < n; i++) {\n        int row_sum = 0;\n        for (int j = 0; j < m; j++) {\n            row_sum += grid[i][j];\n        }\n        total += (row_sum + capacity - 1) / capacity;\n    }\n    return total;\n}\n\nint main() {\n    int n, m, capacity;\n    scanf(\"%d %d\", &n, &m);\n    int grid[100][100];\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < m; j++) {\n            scanf(\"%d\", &grid[i][j]);\n        }\n    }\n    scanf(\"%d\", &capacity);\n    printf(\"%d\\n\", max_fill(n, m, grid, capacity));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "max_fill",
+          "code": "int max_fill(int n, int m, int grid[][100], int capacity) {\n    int total = 0;\n    for (int i = 0; i < n; i++) {\n        int row_sum = 0;\n        for (int j = 0; j < m; j++) {\n            row_sum += grid[i][j];\n        }\n        total += (row_sum + capacity - 1) / capacity;\n    }\n    return total;\n}\n\nint main() {\n    int n, m, capacity;\n    scanf(\"%d %d\", &n, &m);\n    int grid[100][100];\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < m; j++) {\n            scanf(\"%d\", &grid[i][j]);\n        }\n    }\n    scanf(\"%d\", &capacity);\n    printf(\"%d\\n\", max_fill(n, m, grid, capacity));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "max_fill",
+          "code": "int max_fill(int n, int m, int grid[][100], int capacity) {\n    int total = 0;\n    for (int i = 0; i < n; i++) {\n        int row_sum = 0;\n        for (int j = 0; j < m; j++) {\n            row_sum += grid[i][j];\n        }\n        total += (row_sum + capacity - 1) / capacity;\n    }\n    return total;\n}\n\nint main() {\n    int n, m, capacity;\n    scanf(\"%d %d\", &n, &m);\n    int grid[100][100];\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < m; j++) {\n            scanf(\"%d\", &grid[i][j]);\n        }\n    }\n    scanf(\"%d\", &capacity);\n    printf(\"%d\\n\", max_fill(n, m, grid, capacity));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "max_fill",
+          "code": "int max_fill(int n, int m, int grid[][100], int capacity) {\n    int total = 0;\n    for (int i = 0; i < n; i++) {\n        int row_sum = 0;\n        for (int j = 0; j < m; j++) {\n            row_sum += grid[i][j];\n        }\n        total += (row_sum + capacity - 1) / capacity;\n    }\n    return total;\n}\n\nint main() {\n    int n, m, capacity;\n    scanf(\"%d %d\", &n, &m);\n    int grid[100][100];\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < m; j++) {\n            scanf(\"%d\", &grid[i][j]);\n        }\n    }\n    scanf(\"%d\", &capacity);\n    printf(\"%d\\n\", max_fill(n, m, grid, capacity));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "max_fill",
+          "code": "int max_fill(int n, int m, int grid[][100], int capacity) {\n    int total = 0;\n    for (int i = 0; i < n; i++) {\n        int row_sum = 0;\n        for (int j = 0; j < m; j++) {\n            row_sum += grid[i][j];\n        }\n        total += (row_sum + capacity - 1) / capacity;\n    }\n    return total;\n}\n\nint main() {\n    int n, m, capacity;\n    scanf(\"%d %d\", &n, &m);\n    int grid[100][100];\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < m; j++) {\n            scanf(\"%d\", &grid[i][j]);\n        }\n    }\n    scanf(\"%d\", &capacity);\n    printf(\"%d\\n\", max_fill(n, m, grid, capacity));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

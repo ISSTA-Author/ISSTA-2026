@@ -1,0 +1,139 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "compare_asc",
+          "code": "int compare_asc(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "compare_desc",
+          "code": "int compare_desc(const void *a, const void *b) {\n    return *(int*)b - *(int*)a;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_array",
+          "code": "void sort_array(int n, int arr[]) {\n    if (n == 0) return;\n    int sum = arr[0] + arr[n-1];\n    if (sum % 2 == 1) {\n        qsort(arr, n, sizeof(int), compare_asc);\n    } else {\n        qsort(arr, n, sizeof(int), compare_desc);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    if (n == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    int arr[n];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n    }\n    sort_array(n, arr);\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\", arr[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "compare_asc",
+          "code": "int compare_asc(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "compare_desc",
+          "code": "int compare_desc(const void *a, const void *b) {\n    return *(int*)b - *(int*)a;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_array",
+          "code": "void sort_array(int n, int arr[]) {\n    if (n == 0) return;\n    int sum = arr[0] + arr[n-1];\n    if (sum % 2 == 1) {\n        qsort(arr, n, sizeof(int), compare_asc);\n    } else {\n        qsort(arr, n, sizeof(int), compare_desc);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    if (n == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    int arr[n];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n    }\n    sort_array(n, arr);\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\", arr[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "compare_asc",
+          "code": "int compare_asc(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "compare_desc",
+          "code": "int compare_desc(const void *a, const void *b) {\n    return *(int*)b - *(int*)a;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_array",
+          "code": "void sort_array(int n, int arr[]) {\n    if (n == 0) return;\n    int sum = arr[0] + arr[n-1];\n    if (sum % 2 == 1) {\n        qsort(arr, n, sizeof(int), compare_asc);\n    } else {\n        qsort(arr, n, sizeof(int), compare_desc);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    if (n == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    int arr[n];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n    }\n    sort_array(n, arr);\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\", arr[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "compare_asc",
+          "code": "int compare_asc(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "compare_desc",
+          "code": "int compare_desc(const void *a, const void *b) {\n    return *(int*)b - *(int*)a;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_array",
+          "code": "void sort_array(int n, int arr[]) {\n    if (n == 0) return;\n    int sum = arr[0] + arr[n-1];\n    if (sum % 2 == 1) {\n        qsort(arr, n, sizeof(int), compare_asc);\n    } else {\n        qsort(arr, n, sizeof(int), compare_desc);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    if (n == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    int arr[n];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n    }\n    sort_array(n, arr);\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\", arr[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "compare_asc",
+          "code": "int compare_asc(const void *a, const void *b) {\n    return *(int*)a - *(int*)b;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "compare_desc",
+          "code": "int compare_desc(const void *a, const void *b) {\n    return *(int*)b - *(int*)a;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_array",
+          "code": "void sort_array(int n, int arr[]) {\n    if (n == 0) return;\n    int sum = arr[0] + arr[n-1];\n    if (sum % 2 == 1) {\n        qsort(arr, n, sizeof(int), compare_asc);\n    } else {\n        qsort(arr, n, sizeof(int), compare_desc);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    if (n == 0) {\n        printf(\"\\n\");\n        return 0;\n    }\n    int arr[n];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &arr[i]);\n    }\n    sort_array(n, arr);\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\", arr[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

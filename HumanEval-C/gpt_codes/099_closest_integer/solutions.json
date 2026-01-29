@@ -1,0 +1,139 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "closest_integer",
+          "code": "int closest_integer(const char *value) {\n    double val = atof(value);\n    double frac = val - floor(val);\n    if (frac == 0.5) {\n        return (int)ceil(val);\n    } else if (frac == -0.5) {\n        return (int)ceil(val);\n    } else {\n        return (int)round(val);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char value[1000];\n    fgets(value, sizeof(value), stdin);\n    value[strcspn(value, \"\\n\")] = 0;\n    printf(\"%d\\n\", closest_integer(value));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "closest_integer",
+          "code": "int closest_integer(const char *value) {\n    double val = atof(value);\n    double frac = val - floor(val);\n    if (frac == 0.5) {\n        return (int)ceil(val);\n    } else if (frac == -0.5) {\n        return (int)ceil(val);\n    } else {\n        return (int)round(val);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char value[1000];\n    fgets(value, sizeof(value), stdin);\n    value[strcspn(value, \"\\n\")] = 0;\n    printf(\"%d\\n\", closest_integer(value));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "closest_integer",
+          "code": "int closest_integer(const char *value) {\n    double val = atof(value);\n    double frac = val - floor(val);\n    if (frac == 0.5) {\n        return (int)ceil(val);\n    } else if (frac == -0.5) {\n        return (int)ceil(val);\n    } else {\n        return (int)round(val);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char value[1000];\n    fgets(value, sizeof(value), stdin);\n    value[strcspn(value, \"\\n\")] = 0;\n    printf(\"%d\\n\", closest_integer(value));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "closest_integer",
+          "code": "int closest_integer(const char *value) {\n    double val = atof(value);\n    double frac = val - floor(val);\n    if (frac == 0.5) {\n        return (int)ceil(val);\n    } else if (frac == -0.5) {\n        return (int)ceil(val);\n    } else {\n        return (int)round(val);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char value[1000];\n    fgets(value, sizeof(value), stdin);\n    value[strcspn(value, \"\\n\")] = 0;\n    printf(\"%d\\n\", closest_integer(value));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "closest_integer",
+          "code": "int closest_integer(const char *value) {\n    double val = atof(value);\n    double frac = val - floor(val);\n    if (frac == 0.5) {\n        return (int)ceil(val);\n    } else if (frac == -0.5) {\n        return (int)ceil(val);\n    } else {\n        return (int)round(val);\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char value[1000];\n    fgets(value, sizeof(value), stdin);\n    value[strcspn(value, \"\\n\")] = 0;\n    printf(\"%d\\n\", closest_integer(value));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

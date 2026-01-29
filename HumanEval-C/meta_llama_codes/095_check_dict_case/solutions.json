@@ -1,0 +1,125 @@
+{
+  "problem_id": "095_check_dict_case",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "check_case_consistency",
+          "code": "int check_case_consistency(char keys[][100], int n) {\n    if (n == 0) return 0;\n    \n    int has_lower = 0, has_upper = 0;\n    \n    for (int i = 0; i < n; i++) {\n        for (int j = 0; keys[i][j] != '\\0'; j++) {\n            if (keys[i][j] >= 'a' && keys[i][j] <= 'z') {\n                has_lower = 1;\n            } else if (keys[i][j] >= 'A' && keys[i][j] <= 'Z') {\n                has_upper = 1;\n            }\n        }\n    }\n    \n    return (has_lower && !has_upper) || (!has_lower && has_upper);\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char keys[100][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", keys[i]);\n    }\n    \n    if (check_case_consistency(keys, n)) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "check_case_consistency",
+          "code": "int check_case_consistency(char keys[][100], int n) {\n    if (n == 0) return 0;\n    \n    int has_lower = 0, has_upper = 0;\n    \n    for (int i = 0; i < n; i++) {\n        for (int j = 0; keys[i][j] != '\\0'; j++) {\n            if (keys[i][j] >= 'a' && keys[i][j] <= 'z') {\n                has_lower = 1;\n            } else if (keys[i][j] >= 'A' && keys[i][j] <= 'Z') {\n                has_upper = 1;\n            }\n        }\n    }\n    \n    return (has_lower && !has_upper) || (!has_lower && has_upper);\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char keys[100][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", keys[i]);\n    }\n    \n    if (check_case_consistency(keys, n)) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "check_case_consistency",
+          "code": "int check_case_consistency(char keys[][100], int n) {\n    if (n == 0) return 0;\n    \n    int has_lower = 0, has_upper = 0;\n    \n    for (int i = 0; i < n; i++) {\n        for (int j = 0; keys[i][j] != '\\0'; j++) {\n            if (keys[i][j] >= 'a' && keys[i][j] <= 'z') {\n                has_lower = 1;\n            } else if (keys[i][j] >= 'A' && keys[i][j] <= 'Z') {\n                has_upper = 1;\n            }\n        }\n    }\n    \n    return (has_lower && !has_upper) || (!has_lower && has_upper);\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char keys[100][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", keys[i]);\n    }\n    \n    if (check_case_consistency(keys, n)) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "check_case_consistency",
+          "code": "int check_case_consistency(char keys[][100], int n) {\n    if (n == 0) return 0;\n    \n    int has_lower = 0, has_upper = 0;\n    \n    for (int i = 0; i < n; i++) {\n        for (int j = 0; keys[i][j] != '\\0'; j++) {\n            if (keys[i][j] >= 'a' && keys[i][j] <= 'z') {\n                has_lower = 1;\n            } else if (keys[i][j] >= 'A' && keys[i][j] <= 'Z') {\n                has_upper = 1;\n            }\n        }\n    }\n    \n    return (has_lower && !has_upper) || (!has_lower && has_upper);\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char keys[100][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", keys[i]);\n    }\n    \n    if (check_case_consistency(keys, n)) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "check_case_consistency",
+          "code": "int check_case_consistency(char keys[][100], int n) {\n    if (n == 0) return 0;\n    \n    int has_lower = 0, has_upper = 0;\n    \n    for (int i = 0; i < n; i++) {\n        for (int j = 0; keys[i][j] != '\\0'; j++) {\n            if (keys[i][j] >= 'a' && keys[i][j] <= 'z') {\n                has_lower = 1;\n            } else if (keys[i][j] >= 'A' && keys[i][j] <= 'Z') {\n                has_upper = 1;\n            }\n        }\n    }\n    \n    return (has_lower && !has_upper) || (!has_lower && has_upper);\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char keys[100][100];\n    for (int i = 0; i < n; i++) {\n        scanf(\"%s\", keys[i]);\n    }\n    \n    if (check_case_consistency(keys, n)) {\n        printf(\"True\\n\");\n    } else {\n        printf(\"False\\n\");\n    }\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

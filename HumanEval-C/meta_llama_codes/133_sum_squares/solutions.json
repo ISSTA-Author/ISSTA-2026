@@ -1,0 +1,76 @@
+{
+  "problem_num": 133,
+  "problem_name": "sum_squares",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "code": "#include <stdio.h>\n#include <math.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    int sum = 0;\n    \n    for (int i = 0; i < n; i++) {\n        double x;\n        scanf(\"%lf\", &x);\n        int ceiled = (int)ceil(x);\n        sum += ceiled * ceiled;\n    }\n    \n    printf(\"%d\\n\", sum);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": []
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "code": "#include <stdio.h>\n#include <math.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    int total = 0;\n    \n    for (int i = 0; i < n; i++) {\n        double val;\n        scanf(\"%lf\", &val);\n        int c = (int)ceil(val);\n        total += c * c;\n    }\n    \n    printf(\"%d\\n\", total);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": []
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "code": "#include <stdio.h>\n#include <math.h>\n\nint main() {\n    int n, sum = 0;\n    scanf(\"%d\", &n);\n    \n    while (n--) {\n        double x;\n        scanf(\"%lf\", &x);\n        int c = (int)ceil(x);\n        sum += c * c;\n    }\n    \n    printf(\"%d\\n\", sum);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": []
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "code": "#include <stdio.h>\n#include <math.h>\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    \n    int result = 0;\n    double value;\n    \n    for (int i = 0; i < n; i++) {\n        scanf(\"%lf\", &value);\n        int ceiled_value = (int)ceil(value);\n        result = result + (ceiled_value * ceiled_value);\n    }\n    \n    printf(\"%d\\n\", result);\n    \n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": []
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "main",
+          "code": "#include <stdio.h>\n#include <math.h>\n\nint main() {\n    int n, s = 0;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        double x;\n        scanf(\"%lf\", &x);\n        int c = (int)ceil(x);\n        s += c * c;\n    }\n    printf(\"%d\\n\", s);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {},
+            "outputs": {}
+          }
+        }
+      ],
+      "includes": []
+    }
+  ]
+}

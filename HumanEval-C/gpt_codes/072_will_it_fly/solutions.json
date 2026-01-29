@@ -1,0 +1,139 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "clause1_0",
+          "code": "int will_it_fly(int* q, int n, int w) {\n    int sum = 0;\n    for (int i = 0; i < n; i++) sum += q[i];\n    if (sum > w) return 0;\n    for (int i = 0; i < n / 2; i++) {\n        if (q[i] != q[n - 1 - i]) return 0;\n    }\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n, w;\n    scanf(\"%d %d\", &n, &w);\n    int q[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &q[i]);\n    printf(\"%s\\n\", will_it_fly(q, n, w) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "clause2_0",
+          "code": "int will_it_fly(int* q, int n, int w) {\n    int sum = 0;\n    for (int i = 0; i < n; i++) sum += q[i];\n    if (sum > w) return 0;\n    for (int i = 0; i < n / 2; i++) {\n        if (q[i] != q[n - 1 - i]) return 0;\n    }\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n, w;\n    scanf(\"%d %d\", &n, &w);\n    int q[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &q[i]);\n    printf(\"%s\\n\", will_it_fly(q, n, w) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "clause3_0",
+          "code": "int will_it_fly(int* q, int n, int w) {\n    int sum = 0;\n    for (int i = 0; i < n; i++) sum += q[i];\n    if (sum > w) return 0;\n    for (int i = 0; i < n / 2; i++) {\n        if (q[i] != q[n - 1 - i]) return 0;\n    }\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n, w;\n    scanf(\"%d %d\", &n, &w);\n    int q[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &q[i]);\n    printf(\"%s\\n\", will_it_fly(q, n, w) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "clause4_0",
+          "code": "int will_it_fly(int* q, int n, int w) {\n    int sum = 0;\n    for (int i = 0; i < n; i++) sum += q[i];\n    if (sum > w) return 0;\n    for (int i = 0; i < n / 2; i++) {\n        if (q[i] != q[n - 1 - i]) return 0;\n    }\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n, w;\n    scanf(\"%d %d\", &n, &w);\n    int q[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &q[i]);\n    printf(\"%s\\n\", will_it_fly(q, n, w) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "clause5_0",
+          "code": "int will_it_fly(int* q, int n, int w) {\n    int sum = 0;\n    for (int i = 0; i < n; i++) sum += q[i];\n    if (sum > w) return 0;\n    for (int i = 0; i < n / 2; i++) {\n        if (q[i] != q[n - 1 - i]) return 0;\n    }\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n, w;\n    scanf(\"%d %d\", &n, &w);\n    int q[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &q[i]);\n    printf(\"%s\\n\", will_it_fly(q, n, w) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

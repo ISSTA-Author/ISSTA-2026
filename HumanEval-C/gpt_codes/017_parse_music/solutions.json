@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "parse_notes",
+          "code": "void parse_notes(char *s) {\n    int i = 0, first = 1;\n    while (s[i]) {\n        if (!first) printf(\" \");\n        first = 0;\n        if (s[i] == 'o' && s[i+1] == '|' && s[i+2] == '|') {\n            printf(\"4\");\n            i += 3;\n        } else if (s[i] == 'o' && s[i+1] == '|') {\n            printf(\"2\");\n            i += 2;\n        } else if (s[i] == 'o') {\n            printf(\"1\");\n            i++;\n        } else if (s[i] == '.' && s[i+1] == '|') {\n            printf(\"1\");\n            i += 2;\n        } else {\n            i++;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%[^\\n]\", s);\n    parse_notes(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "convert_music",
+          "code": "void convert_music(char *notation) {\n    int idx = 0, first = 1;\n    while (notation[idx]) {\n        if (!first) printf(\" \");\n        first = 0;\n        if (notation[idx] == 'o' && notation[idx+1] == '|' && notation[idx+2] == '|') {\n            printf(\"4\");\n            idx += 3;\n        } else if (notation[idx] == 'o' && notation[idx+1] == '|') {\n            printf(\"2\");\n            idx += 2;\n        } else if (notation[idx] == 'o') {\n            printf(\"1\");\n            idx++;\n        } else if (notation[idx] == '.' && notation[idx+1] == '|') {\n            printf(\"1\");\n            idx += 2;\n        } else {\n            idx++;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char music[1000];\n    scanf(\"%[^\\n]\", music);\n    convert_music(music);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

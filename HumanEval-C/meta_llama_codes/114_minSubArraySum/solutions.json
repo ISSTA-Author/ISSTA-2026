@@ -1,0 +1,118 @@
+{
+  "problem_id": "114_minSubArraySum",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "find_min_subarray_sum",
+          "code": "int find_min_subarray_sum(int *arr, int n) {\n    int min_sum = arr[0];\n    int current_sum = arr[0];\n    for (int i = 1; i < n; i++) {\n        current_sum = arr[i] < current_sum + arr[i] ? arr[i] : current_sum + arr[i];\n        if (current_sum < min_sum) {\n            min_sum = current_sum;\n        }\n    }\n    return min_sum;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = find_min_subarray_sum(arr, n);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "find_min_subarray_sum",
+          "code": "int find_min_subarray_sum(int *arr, int n) {\n    int min_sum = arr[0];\n    int current_sum = arr[0];\n    for (int i = 1; i < n; i++) {\n        current_sum = arr[i] < current_sum + arr[i] ? arr[i] : current_sum + arr[i];\n        if (current_sum < min_sum) {\n            min_sum = current_sum;\n        }\n    }\n    return min_sum;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = find_min_subarray_sum(arr, n);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "find_min_subarray_sum",
+          "code": "int find_min_subarray_sum(int *arr, int n) {\n    int min_sum = arr[0];\n    int current_sum = arr[0];\n    for (int i = 1; i < n; i++) {\n        current_sum = arr[i] < current_sum + arr[i] ? arr[i] : current_sum + arr[i];\n        if (current_sum < min_sum) {\n            min_sum = current_sum;\n        }\n    }\n    return min_sum;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = find_min_subarray_sum(arr, n);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "find_min_subarray_sum",
+          "code": "int find_min_subarray_sum(int *arr, int n) {\n    int min_sum = arr[0];\n    int current_sum = arr[0];\n    for (int i = 1; i < n; i++) {\n        current_sum = arr[i] < current_sum + arr[i] ? arr[i] : current_sum + arr[i];\n        if (current_sum < min_sum) {\n            min_sum = current_sum;\n        }\n    }\n    return min_sum;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = find_min_subarray_sum(arr, n);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "find_min_subarray_sum",
+          "code": "int find_min_subarray_sum(int *arr, int n) {\n    int min_sum = arr[0];\n    int current_sum = arr[0];\n    for (int i = 1; i < n; i++) {\n        current_sum = arr[i] < current_sum + arr[i] ? arr[i] : current_sum + arr[i];\n        if (current_sum < min_sum) {\n            min_sum = current_sum;\n        }\n    }\n    return min_sum;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = find_min_subarray_sum(arr, n);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>"
+  ]
+}

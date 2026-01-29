@@ -1,0 +1,52 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "is_palindrome",
+          "code": "int is_palindrome(char *s) {\n    int len = strlen(s);\n    for (int i = 0; i < len/2; i++)\n        if (s[i] != s[len-1-i]) return 0;\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "make_palindrome",
+          "code": "void make_palindrome(char *s) {\n    int len = strlen(s);\n    for (int i = 0; i <= len; i++) {\n        char test[2000];\n        strcpy(test, s);\n        for (int j = len-i-1; j >= 0; j--) {\n            test[len + (len-i-1-j)] = s[j];\n        }\n        test[len + len-i] = '\\0';\n        if (is_palindrome(test)) {\n            printf(\"%s\\n\", test);\n            return;\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%s\", s);\n    make_palindrome(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "check_palindrome",
+          "code": "int check_palindrome(char *str) {\n    int length = strlen(str);\n    for (int i = 0; i < length/2; i++)\n        if (str[i] != str[length-i-1]) return 0;\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "create_palindrome",
+          "code": "void create_palindrome(char *input) {\n    int size = strlen(input);\n    for (int i = 0; i <= size; i++) {\n        char result[2000];\n        strcpy(result, input);\n        for (int j = size-i-1; j >= 0; j--) {\n            result[size + (size-i-1-j)] = input[j];\n        }\n        result[size + size-i] = '\\0';\n        if (check_palindrome(result)) {\n            printf(\"%s\\n\", result);\n            return;\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char data[1000];\n    scanf(\"%s\", data);\n    create_palindrome(data);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ]
+}

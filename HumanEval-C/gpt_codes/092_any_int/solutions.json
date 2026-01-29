@@ -1,0 +1,139 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "any_int",
+          "code": "int any_int(double x, double y, double z) {\n    int ix = (int)x, iy = (int)y, iz = (int)z;\n    if (x != ix || y != iy || z != iz) return 0;\n    return (ix + iy == iz) || (ix + iz == iy) || (iy + iz == ix);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double x, y, z;\n    scanf(\"%lf %lf %lf\", &x, &y, &z);\n    printf(\"%s\\n\", any_int(x, y, z) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "any_int",
+          "code": "int any_int(double x, double y, double z) {\n    int ix = (int)x, iy = (int)y, iz = (int)z;\n    if (x != ix || y != iy || z != iz) return 0;\n    return (ix + iy == iz) || (ix + iz == iy) || (iy + iz == ix);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double x, y, z;\n    scanf(\"%lf %lf %lf\", &x, &y, &z);\n    printf(\"%s\\n\", any_int(x, y, z) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "any_int",
+          "code": "int any_int(double x, double y, double z) {\n    int ix = (int)x, iy = (int)y, iz = (int)z;\n    if (x != ix || y != iy || z != iz) return 0;\n    return (ix + iy == iz) || (ix + iz == iy) || (iy + iz == ix);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double x, y, z;\n    scanf(\"%lf %lf %lf\", &x, &y, &z);\n    printf(\"%s\\n\", any_int(x, y, z) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "any_int",
+          "code": "int any_int(double x, double y, double z) {\n    int ix = (int)x, iy = (int)y, iz = (int)z;\n    if (x != ix || y != iy || z != iz) return 0;\n    return (ix + iy == iz) || (ix + iz == iy) || (iy + iz == ix);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double x, y, z;\n    scanf(\"%lf %lf %lf\", &x, &y, &z);\n    printf(\"%s\\n\", any_int(x, y, z) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "any_int",
+          "code": "int any_int(double x, double y, double z) {\n    int ix = (int)x, iy = (int)y, iz = (int)z;\n    if (x != ix || y != iy || z != iz) return 0;\n    return (ix + iy == iz) || (ix + iz == iy) || (iy + iz == ix);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    double x, y, z;\n    scanf(\"%lf %lf %lf\", &x, &y, &z);\n    printf(\"%s\\n\", any_int(x, y, z) ? \"True\" : \"False\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

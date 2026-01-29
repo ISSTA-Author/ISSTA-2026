@@ -1,0 +1,14 @@
+{
+  "clauses": [
+    {
+      "clause_id": 1,
+      "description": "Convert number to base",
+      "code": "void change_base(int num, int base, char* result) {\n    if (num == 0) {\n        strcpy(result, \"0\");\n        return;\n    }\n    char temp[100];\n    int idx = 0;\n    while (num > 0) {\n        temp[idx++] = '0' + (num % base);\n        num /= base;\n    }\n    for (int i = 0; i < idx; i++) {\n        result[i] = temp[idx - 1 - i];\n    }\n    result[idx] = '\\0';\n}"
+    },
+    {
+      "clause_id": 2,
+      "description": "Main function with stdin/stdout",
+      "code": "int main() {\n    int num, base;\n    scanf(\"%d %d\", &num, &base);\n    char result[100];\n    change_base(num, base, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}"
+    }
+  ]
+}

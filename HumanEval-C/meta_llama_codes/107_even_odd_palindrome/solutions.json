@@ -1,0 +1,118 @@
+{
+  "problem_id": "107_even_odd_palindrome",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "count_even_odd_palindromes",
+          "code": "void count_even_odd_palindromes(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    for (int i = 1; i <= n; i++) {\n        int num = i, rev = 0, temp = i;\n        while (temp > 0) {\n            rev = rev * 10 + temp % 10;\n            temp /= 10;\n        }\n        if (num == rev) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    count_even_odd_palindromes(n, &even_count, &odd_count);\n    printf(\"(%d %d)\\n\", even_count, odd_count);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "count_even_odd_palindromes",
+          "code": "void count_even_odd_palindromes(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    for (int i = 1; i <= n; i++) {\n        int num = i, rev = 0, temp = i;\n        while (temp > 0) {\n            rev = rev * 10 + temp % 10;\n            temp /= 10;\n        }\n        if (num == rev) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    count_even_odd_palindromes(n, &even_count, &odd_count);\n    printf(\"(%d %d)\\n\", even_count, odd_count);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "count_even_odd_palindromes",
+          "code": "void count_even_odd_palindromes(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    for (int i = 1; i <= n; i++) {\n        int num = i, rev = 0, temp = i;\n        while (temp > 0) {\n            rev = rev * 10 + temp % 10;\n            temp /= 10;\n        }\n        if (num == rev) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    count_even_odd_palindromes(n, &even_count, &odd_count);\n    printf(\"(%d %d)\\n\", even_count, odd_count);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "count_even_odd_palindromes",
+          "code": "void count_even_odd_palindromes(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    for (int i = 1; i <= n; i++) {\n        int num = i, rev = 0, temp = i;\n        while (temp > 0) {\n            rev = rev * 10 + temp % 10;\n            temp /= 10;\n        }\n        if (num == rev) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    count_even_odd_palindromes(n, &even_count, &odd_count);\n    printf(\"(%d %d)\\n\", even_count, odd_count);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "count_even_odd_palindromes",
+          "code": "void count_even_odd_palindromes(int n, int *even_count, int *odd_count) {\n    *even_count = 0;\n    *odd_count = 0;\n    for (int i = 1; i <= n; i++) {\n        int num = i, rev = 0, temp = i;\n        while (temp > 0) {\n            rev = rev * 10 + temp % 10;\n            temp /= 10;\n        }\n        if (num == rev) {\n            if (i % 2 == 0) {\n                (*even_count)++;\n            } else {\n                (*odd_count)++;\n            }\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int even_count, odd_count;\n    count_even_odd_palindromes(n, &even_count, &odd_count);\n    printf(\"(%d %d)\\n\", even_count, odd_count);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>"
+  ]
+}

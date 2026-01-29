@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "get_decimal_part",
+          "code": "double get_decimal_part(double num) {\n    return num - (int)num;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    double num;\n    scanf(\"%lf\", &num);\n    double decimal = get_decimal_part(num);\n    printf(\"%f\\n\", decimal);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "truncate",
+          "code": "double truncate(double x) {\n    return x - (int)x;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    double value;\n    scanf(\"%lf\", &value);\n    double result = truncate(value);\n    printf(\"%f\\n\", result);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}

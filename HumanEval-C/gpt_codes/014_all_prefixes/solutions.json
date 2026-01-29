@@ -1,0 +1,42 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "print_prefixes",
+          "code": "void print_prefixes(char *s) {\n    int len = strlen(s);\n    for (int i = 1; i <= len; i++) {\n        for (int j = 0; j < i; j++) printf(\"%c\", s[j]);\n        if (i < len) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%s\", s);\n    print_prefixes(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "output_all_prefixes",
+          "code": "void output_all_prefixes(char *str) {\n    int size = strlen(str);\n    for (int i = 1; i <= size; i++) {\n        for (int j = 0; j < i; j++) printf(\"%c\", str[j]);\n        if (i < size) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char input[1000];\n    scanf(\"%s\", input);\n    output_all_prefixes(input);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ]
+}

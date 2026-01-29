@@ -1,0 +1,114 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits",
+          "code": "int count_odd_digits(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isdigit(s[i]) && (s[i] - '0') % 2 == 1) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "odd_count",
+          "code": "void odd_count(int n, char lst[][100], char result[][200]) {\n    for (int i = 0; i < n; i++) {\n        int count = count_odd_digits(lst[i]);\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, count, count, count);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char lst[n][100];\n    for (int i = 0; i < n; i++) {\n        fgets(lst[i], sizeof(lst[i]), stdin);\n        lst[i][strcspn(lst[i], \"\\n\")] = 0;\n    }\n    \n    char result[n][200];\n    odd_count(n, lst, result);\n    \n    for (int i = 0; i < n; i++) {\n        printf(\"%s\", result[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits",
+          "code": "int count_odd_digits(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isdigit(s[i]) && (s[i] - '0') % 2 == 1) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "odd_count",
+          "code": "void odd_count(int n, char lst[][100], char result[][200]) {\n    for (int i = 0; i < n; i++) {\n        int count = count_odd_digits(lst[i]);\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, count, count, count);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char lst[n][100];\n    for (int i = 0; i < n; i++) {\n        fgets(lst[i], sizeof(lst[i]), stdin);\n        lst[i][strcspn(lst[i], \"\\n\")] = 0;\n    }\n    \n    char result[n][200];\n    odd_count(n, lst, result);\n    \n    for (int i = 0; i < n; i++) {\n        printf(\"%s\", result[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits",
+          "code": "int count_odd_digits(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isdigit(s[i]) && (s[i] - '0') % 2 == 1) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "odd_count",
+          "code": "void odd_count(int n, char lst[][100], char result[][200]) {\n    for (int i = 0; i < n; i++) {\n        int count = count_odd_digits(lst[i]);\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, count, count, count);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char lst[n][100];\n    for (int i = 0; i < n; i++) {\n        fgets(lst[i], sizeof(lst[i]), stdin);\n        lst[i][strcspn(lst[i], \"\\n\")] = 0;\n    }\n    \n    char result[n][200];\n    odd_count(n, lst, result);\n    \n    for (int i = 0; i < n; i++) {\n        printf(\"%s\", result[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits",
+          "code": "int count_odd_digits(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isdigit(s[i]) && (s[i] - '0') % 2 == 1) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "odd_count",
+          "code": "void odd_count(int n, char lst[][100], char result[][200]) {\n    for (int i = 0; i < n; i++) {\n        int count = count_odd_digits(lst[i]);\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, count, count, count);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char lst[n][100];\n    for (int i = 0; i < n; i++) {\n        fgets(lst[i], sizeof(lst[i]), stdin);\n        lst[i][strcspn(lst[i], \"\\n\")] = 0;\n    }\n    \n    char result[n][200];\n    odd_count(n, lst, result);\n    \n    for (int i = 0; i < n; i++) {\n        printf(\"%s\", result[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "count_odd_digits",
+          "code": "int count_odd_digits(const char *s) {\n    int count = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isdigit(s[i]) && (s[i] - '0') % 2 == 1) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "odd_count",
+          "code": "void odd_count(int n, char lst[][100], char result[][200]) {\n    for (int i = 0; i < n; i++) {\n        int count = count_odd_digits(lst[i]);\n        sprintf(result[i], \"the number of odd elements %dn the str%dng %d of the %dnput.\", count, count, count, count);\n    }\n}\n\nint main() {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    \n    char lst[n][100];\n    for (int i = 0; i < n; i++) {\n        fgets(lst[i], sizeof(lst[i]), stdin);\n        lst[i][strcspn(lst[i], \"\\n\")] = 0;\n    }\n    \n    char result[n][200];\n    odd_count(n, lst, result);\n    \n    for (int i = 0; i < n; i++) {\n        printf(\"%s\", result[i]);\n        if (i < n - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <stdlib.h>",
+        "#include <string.h>",
+        "#include <math.h>",
+        "#include <ctype.h>"
+      ]
+    }
+  ]
+}

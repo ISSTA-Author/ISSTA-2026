@@ -1,0 +1,119 @@
+{
+  "problem_id": "029_filter_by_prefix",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "filter_by_prefix",
+          "code": "void filter_by_prefix(char strs[][1000], int n, char *prefix, char result[][1000], int *result_len) {\n    *result_len = 0;\n    int prefix_len = strlen(prefix);\n    for (int i = 0; i < n; i++) {\n        int match = 1;\n        for (int j = 0; j < prefix_len; j++) {\n            if (strs[i][j] != prefix[j]) {\n                match = 0;\n                break;\n            }\n        }\n        if (match) {\n            strcpy(result[(*result_len)++], strs[i]);\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    char strs[n][1000];\n    for (int i = 0; i < n; i++) {\n        fgets(strs[i], sizeof(strs[i]), stdin);\n        strs[i][strcspn(strs[i], \"\\n\")] = 0;\n    }\n    char prefix[1000];\n    fgets(prefix, sizeof(prefix), stdin);\n    prefix[strcspn(prefix, \"\\n\")] = 0;\n    char result[n][1000];\n    int result_len;\n    filter_by_prefix(strs, n, prefix, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "filter_by_prefix",
+          "code": "void filter_by_prefix(char strs[][1000], int n, char *prefix, char result[][1000], int *result_len) {\n    *result_len = 0;\n    int prefix_len = strlen(prefix);\n    for (int i = 0; i < n; i++) {\n        int match = 1;\n        for (int j = 0; j < prefix_len; j++) {\n            if (strs[i][j] != prefix[j]) {\n                match = 0;\n                break;\n            }\n        }\n        if (match) {\n            strcpy(result[(*result_len)++], strs[i]);\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    char strs[n][1000];\n    for (int i = 0; i < n; i++) {\n        fgets(strs[i], sizeof(strs[i]), stdin);\n        strs[i][strcspn(strs[i], \"\\n\")] = 0;\n    }\n    char prefix[1000];\n    fgets(prefix, sizeof(prefix), stdin);\n    prefix[strcspn(prefix, \"\\n\")] = 0;\n    char result[n][1000];\n    int result_len;\n    filter_by_prefix(strs, n, prefix, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "filter_by_prefix",
+          "code": "void filter_by_prefix(char strs[][1000], int n, char *prefix, char result[][1000], int *result_len) {\n    *result_len = 0;\n    int prefix_len = strlen(prefix);\n    for (int i = 0; i < n; i++) {\n        int match = 1;\n        for (int j = 0; j < prefix_len; j++) {\n            if (strs[i][j] != prefix[j]) {\n                match = 0;\n                break;\n            }\n        }\n        if (match) {\n            strcpy(result[(*result_len)++], strs[i]);\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    char strs[n][1000];\n    for (int i = 0; i < n; i++) {\n        fgets(strs[i], sizeof(strs[i]), stdin);\n        strs[i][strcspn(strs[i], \"\\n\")] = 0;\n    }\n    char prefix[1000];\n    fgets(prefix, sizeof(prefix), stdin);\n    prefix[strcspn(prefix, \"\\n\")] = 0;\n    char result[n][1000];\n    int result_len;\n    filter_by_prefix(strs, n, prefix, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "filter_by_prefix",
+          "code": "void filter_by_prefix(char strs[][1000], int n, char *prefix, char result[][1000], int *result_len) {\n    *result_len = 0;\n    int prefix_len = strlen(prefix);\n    for (int i = 0; i < n; i++) {\n        int match = 1;\n        for (int j = 0; j < prefix_len; j++) {\n            if (strs[i][j] != prefix[j]) {\n                match = 0;\n                break;\n            }\n        }\n        if (match) {\n            strcpy(result[(*result_len)++], strs[i]);\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    char strs[n][1000];\n    for (int i = 0; i < n; i++) {\n        fgets(strs[i], sizeof(strs[i]), stdin);\n        strs[i][strcspn(strs[i], \"\\n\")] = 0;\n    }\n    char prefix[1000];\n    fgets(prefix, sizeof(prefix), stdin);\n    prefix[strcspn(prefix, \"\\n\")] = 0;\n    char result[n][1000];\n    int result_len;\n    filter_by_prefix(strs, n, prefix, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "filter_by_prefix",
+          "code": "void filter_by_prefix(char strs[][1000], int n, char *prefix, char result[][1000], int *result_len) {\n    *result_len = 0;\n    int prefix_len = strlen(prefix);\n    for (int i = 0; i < n; i++) {\n        int match = 1;\n        for (int j = 0; j < prefix_len; j++) {\n            if (strs[i][j] != prefix[j]) {\n                match = 0;\n                break;\n            }\n        }\n        if (match) {\n            strcpy(result[(*result_len)++], strs[i]);\n        }\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    getchar();\n    char strs[n][1000];\n    for (int i = 0; i < n; i++) {\n        fgets(strs[i], sizeof(strs[i]), stdin);\n        strs[i][strcspn(strs[i], \"\\n\")] = 0;\n    }\n    char prefix[1000];\n    fgets(prefix, sizeof(prefix), stdin);\n    prefix[strcspn(prefix, \"\\n\")] = 0;\n    char result[n][1000];\n    int result_len;\n    filter_by_prefix(strs, n, prefix, result, &result_len);\n    for (int i = 0; i < result_len; i++) {\n        printf(\"%s\", result[i]);\n        if (i < result_len - 1) printf(\" \");\n    }\n    printf(\"\\n\");\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>",
+    "<string.h>"
+  ]
+}

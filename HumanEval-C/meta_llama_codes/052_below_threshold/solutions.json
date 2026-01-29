@@ -1,0 +1,118 @@
+{
+  "problem_id": "052_below_threshold",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "count_below_threshold",
+          "code": "int count_below_threshold(int *arr, int n, int threshold) {\n    int count = 0;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] < threshold) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n, threshold;\n    scanf(\"%d %d\", &n, &threshold);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = count_below_threshold(arr, n, threshold);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "count_below_threshold",
+          "code": "int count_below_threshold(int *arr, int n, int threshold) {\n    int count = 0;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] < threshold) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n, threshold;\n    scanf(\"%d %d\", &n, &threshold);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = count_below_threshold(arr, n, threshold);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "count_below_threshold",
+          "code": "int count_below_threshold(int *arr, int n, int threshold) {\n    int count = 0;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] < threshold) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n, threshold;\n    scanf(\"%d %d\", &n, &threshold);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = count_below_threshold(arr, n, threshold);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "count_below_threshold",
+          "code": "int count_below_threshold(int *arr, int n, int threshold) {\n    int count = 0;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] < threshold) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n, threshold;\n    scanf(\"%d %d\", &n, &threshold);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = count_below_threshold(arr, n, threshold);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "count_below_threshold",
+          "code": "int count_below_threshold(int *arr, int n, int threshold) {\n    int count = 0;\n    for (int i = 0; i < n; i++) {\n        if (arr[i] < threshold) {\n            count++;\n        }\n    }\n    return count;\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n, threshold;\n    scanf(\"%d %d\", &n, &threshold);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    int result = count_below_threshold(arr, n, threshold);\n    printf(\"%d\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>"
+  ]
+}

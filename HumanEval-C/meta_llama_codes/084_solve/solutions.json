@@ -1,0 +1,120 @@
+{
+  "problem_id": "084_solve",
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "solve_case_swap",
+          "code": "void solve_case_swap(char *s, char *result) {\n    int has_alpha = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isalpha(s[i])) {\n            has_alpha = 1;\n            break;\n        }\n    }\n    if (!has_alpha) {\n        for (int i = 0; s[i]; i++) {\n            result[strlen(s) - 1 - i] = s[i];\n        }\n        result[strlen(s)] = '\\0';\n    } else {\n        for (int i = 0; s[i]; i++) {\n            if (islower(s[i])) {\n                result[i] = toupper(s[i]);\n            } else if (isupper(s[i])) {\n                result[i] = tolower(s[i]);\n            } else {\n                result[i] = s[i];\n            }\n        }\n        result[strlen(s)] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    char result[1000];\n    solve_case_swap(s, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "solve_case_swap",
+          "code": "void solve_case_swap(char *s, char *result) {\n    int has_alpha = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isalpha(s[i])) {\n            has_alpha = 1;\n            break;\n        }\n    }\n    if (!has_alpha) {\n        for (int i = 0; s[i]; i++) {\n            result[strlen(s) - 1 - i] = s[i];\n        }\n        result[strlen(s)] = '\\0';\n    } else {\n        for (int i = 0; s[i]; i++) {\n            if (islower(s[i])) {\n                result[i] = toupper(s[i]);\n            } else if (isupper(s[i])) {\n                result[i] = tolower(s[i]);\n            } else {\n                result[i] = s[i];\n            }\n        }\n        result[strlen(s)] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    char result[1000];\n    solve_case_swap(s, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "solve_case_swap",
+          "code": "void solve_case_swap(char *s, char *result) {\n    int has_alpha = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isalpha(s[i])) {\n            has_alpha = 1;\n            break;\n        }\n    }\n    if (!has_alpha) {\n        for (int i = 0; s[i]; i++) {\n            result[strlen(s) - 1 - i] = s[i];\n        }\n        result[strlen(s)] = '\\0';\n    } else {\n        for (int i = 0; s[i]; i++) {\n            if (islower(s[i])) {\n                result[i] = toupper(s[i]);\n            } else if (isupper(s[i])) {\n                result[i] = tolower(s[i]);\n            } else {\n                result[i] = s[i];\n            }\n        }\n        result[strlen(s)] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    char result[1000];\n    solve_case_swap(s, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "solve_case_swap",
+          "code": "void solve_case_swap(char *s, char *result) {\n    int has_alpha = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isalpha(s[i])) {\n            has_alpha = 1;\n            break;\n        }\n    }\n    if (!has_alpha) {\n        for (int i = 0; s[i]; i++) {\n            result[strlen(s) - 1 - i] = s[i];\n        }\n        result[strlen(s)] = '\\0';\n    } else {\n        for (int i = 0; s[i]; i++) {\n            if (islower(s[i])) {\n                result[i] = toupper(s[i]);\n            } else if (isupper(s[i])) {\n                result[i] = tolower(s[i]);\n            } else {\n                result[i] = s[i];\n            }\n        }\n        result[strlen(s)] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    char result[1000];\n    solve_case_swap(s, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "solve_case_swap",
+          "code": "void solve_case_swap(char *s, char *result) {\n    int has_alpha = 0;\n    for (int i = 0; s[i]; i++) {\n        if (isalpha(s[i])) {\n            has_alpha = 1;\n            break;\n        }\n    }\n    if (!has_alpha) {\n        for (int i = 0; s[i]; i++) {\n            result[strlen(s) - 1 - i] = s[i];\n        }\n        result[strlen(s)] = '\\0';\n    } else {\n        for (int i = 0; s[i]; i++) {\n            if (islower(s[i])) {\n                result[i] = toupper(s[i]);\n            } else if (isupper(s[i])) {\n                result[i] = tolower(s[i]);\n            } else {\n                result[i] = s[i];\n            }\n        }\n        result[strlen(s)] = '\\0';\n    }\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    char result[1000];\n    solve_case_swap(s, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>",
+    "<string.h>",
+    "<ctype.h>"
+  ]
+}

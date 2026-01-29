@@ -1,0 +1,42 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "find_longest",
+          "code": "int find_longest(char strs[][100], int n) {\n    int max_len = 0, idx = 0;\n    for (int i = 0; i < n; i++) {\n        int len = strlen(strs[i]);\n        if (len > max_len) {\n            max_len = len;\n            idx = i;\n        }\n    }\n    return idx;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    char strs[n][100];\n    for (int i = 0; i < n; i++) scanf(\"%s\", strs[i]);\n    int idx = find_longest(strs, n);\n    printf(\"%s\\n\", strs[idx]);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "longest_index",
+          "code": "int longest_index(char words[][100], int count) {\n    int max_size = 0, position = 0;\n    for (int i = 0; i < count; i++) {\n        int size = strlen(words[i]);\n        if (size > max_size) {\n            max_size = size;\n            position = i;\n        }\n    }\n    return position;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int num;\n    scanf(\"%d\", &num);\n    char data[num][100];\n    for (int i = 0; i < num; i++) scanf(\"%s\", data[i]);\n    printf(\"%s\\n\", data[longest_index(data, num)]);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "print_all_prefixes",
+          "code": "void print_all_prefixes(char *s, int len) {\n    for (int i = 1; i <= len; i++) {\n        for (int j = 0; j < i; j++) {\n            printf(\"%c\", s[j]);\n        }\n        if (i < len) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    print_all_prefixes(s, len);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "print_all_prefixes",
+          "code": "void print_all_prefixes(char *s, int len) {\n    for (int i = 1; i <= len; i++) {\n        for (int j = 0; j < i; j++) {\n            printf(\"%c\", s[j]);\n        }\n        if (i < len) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    print_all_prefixes(s, len);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "print_all_prefixes",
+          "code": "void print_all_prefixes(char *s, int len) {\n    for (int i = 1; i <= len; i++) {\n        for (int j = 0; j < i; j++) {\n            printf(\"%c\", s[j]);\n        }\n        if (i < len) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    print_all_prefixes(s, len);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "print_all_prefixes",
+          "code": "void print_all_prefixes(char *s, int len) {\n    for (int i = 1; i <= len; i++) {\n        for (int j = 0; j < i; j++) {\n            printf(\"%c\", s[j]);\n        }\n        if (i < len) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    print_all_prefixes(s, len);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "print_all_prefixes",
+          "code": "void print_all_prefixes(char *s, int len) {\n    for (int i = 1; i <= len; i++) {\n        for (int j = 0; j < i; j++) {\n            printf(\"%c\", s[j]);\n        }\n        if (i < len) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {
+            "outputs": {}
+          }
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, sizeof(s), stdin);\n    s[strcspn(s, \"\\n\")] = 0;\n    int len = strlen(s);\n    print_all_prefixes(s, len);\n    return 0;\n}",
+          "shared_variables": {
+            "inputs": {}
+          }
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    }
+  ],
+  "includes": [
+    "<stdio.h>",
+    "<string.h>"
+  ]
+}

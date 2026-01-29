@@ -1,0 +1,50 @@
+{
+  "programs": [
+    {
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "rescale",
+          "code": "void rescale(double *arr, int n) {\n    double min_val = arr[0], max_val = arr[0];\n    for (int i = 1; i < n; i++) {\n        if (arr[i] < min_val) min_val = arr[i];\n        if (arr[i] > max_val) max_val = arr[i];\n    }\n    double range = max_val - min_val;\n    for (int i = 0; i < n; i++) {\n        printf(\"%f\", (arr[i] - min_val) / range);\n        if (i < n-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    double arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%lf\", &arr[i]);\n    rescale(arr, n);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "normalize",
+          "code": "void normalize(double *values, int count) {\n    double minimum = values[0], maximum = values[0];\n    for (int i = 1; i < count; i++) {\n        if (values[i] < minimum) minimum = values[i];\n        if (values[i] > maximum) maximum = values[i];\n    }\n    double span = maximum - minimum;\n    for (int i = 0; i < count; i++) {\n        printf(\"%f\", (values[i] - minimum) / span);\n        if (i < count-1) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int size;\n    scanf(\"%d\", &size);\n    double nums[size];\n    for (int i = 0; i < size; i++) scanf(\"%lf\", &nums[i]);\n    normalize(nums, size);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    }
+  ]
+}
