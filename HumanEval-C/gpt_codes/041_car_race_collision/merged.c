@@ -1,7 +1,4 @@
 #include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <math.h>
 
 int car_race_collision(int n) {
     return n * n;
@@ -14,3 +11,20 @@ int main() {
     return 0;
 }
 
+int collision_count(int n) {
+    return n * n;
+}
+
+int total_collisions(int cars) {
+    return cars * cars;
+}
+
+int race_result(int num) {
+    int res = num;
+    res *= num;
+    return res;
+}
+
+int compute_collisions(int k) {
+    return k * k;
+}

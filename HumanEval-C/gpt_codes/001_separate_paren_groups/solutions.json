@@ -35,6 +35,60 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "parse_paren_groups",
+          "code": "void parse_paren_groups(char *s) {\n    int lvl = 0, bg = -1;\n    for (int i = 0; s[i]; i++) {\n        if (s[i] == '(') {\n            if (lvl == 0) bg = i;\n            lvl++;\n        } else if (s[i] == ')') {\n            lvl--;\n            if (lvl == 0 && bg >= 0) {\n                for (int k = bg; k <= i; k++) printf(\"%c\", s[k]);\n                printf(\"\\n\");\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    fgets(s, 1000, stdin);\n    parse_paren_groups(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "split_groups",
+          "code": "void split_groups(char *text) {\n    int nesting = 0, open_pos = -1;\n    for (int idx = 0; text[idx]; idx++) {\n        if (text[idx] == '(') {\n            if (nesting == 0) open_pos = idx;\n            nesting++;\n        } else if (text[idx] == ')') {\n            nesting--;\n            if (nesting == 0 && open_pos >= 0) {\n                for (int c = open_pos; c <= idx; c++) printf(\"%c\", text[c]);\n                printf(\"\\n\");\n            }\n        }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char text[1000];\n    fgets(text, 1000, stdin);\n    split_groups(text);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "isolate_balanced",
+          "code": "void isolate_balanced(char *buf) {\n    int depth = 0, s = -1;\n    for (int i = 0; buf[i]; i++) {\n        char c = buf[i];\n        if (c == '(') { if (!depth) s = i; depth++; }\n        else if (c == ')') { depth--; if (!depth && s >= 0) { for (int j = s; j <= i; j++) printf(\"%c\", buf[j]); printf(\"\\n\"); } }\n    }\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char buf[1000];\n    fgets(buf, 1000, stdin);\n    isolate_balanced(buf);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

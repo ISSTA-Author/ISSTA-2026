@@ -37,6 +37,63 @@
         "#include <stdio.h>",
         "#include <ctype.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "distinct_count",
+          "code": "int distinct_count(char *s) {\n    int seen[256] = {0}, n = 0;\n    for (int i = 0; s[i]; i++) {\n        int c = tolower((unsigned char)s[i]);\n        if (!seen[c]) { seen[c] = 1; n++; }\n    }\n    return n;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%s\", s);\n    printf(\"%d\\n\", distinct_count(s));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "count_unique_chars",
+          "code": "int count_unique_chars(char *str) {\n    int table[256] = {0}, total = 0;\n    int i = 0;\n    while (str[i]) {\n        int c = tolower((unsigned char)str[i]);\n        if (!table[c]) { table[c] = 1; total++; }\n        i++;\n    }\n    return total;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char str[1000];\n    scanf(\"%s\", str);\n    printf(\"%d\\n\", count_unique_chars(str));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <ctype.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "num_distinct",
+          "code": "int num_distinct(char *w) {\n    int freq[256] = {0}, cnt = 0;\n    for (int k = 0; w[k]; k++) {\n        int c = tolower((unsigned char)w[k]);\n        if (!freq[c]) { freq[c] = 1; cnt++; }\n    }\n    return cnt;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char w[1000];\n    scanf(\"%s\", w);\n    printf(\"%d\\n\", num_distinct(w));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <ctype.h>"
+      ]
     }
   ]
 }

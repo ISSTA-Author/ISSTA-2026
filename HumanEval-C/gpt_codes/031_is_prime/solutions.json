@@ -35,6 +35,60 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "prime_test",
+          "code": "int prime_test(int n) {\n    if(n<2) return 0;\n    for(int i=2;i*i<=n;i++) if(n%i==0) return 0;\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\",&n);\n    printf(\"%d\\n\",prime_test(n));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "is_prime_num",
+          "code": "int is_prime_num(int v) {\n    if(v<=1) return 0;\n    int d=2;\n    while(d*d<=v){if(v%d==0)return 0;d++;}\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int v;\n    scanf(\"%d\",&v);\n    printf(\"%d\\n\",is_prime_num(v));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "test_primality",
+          "code": "int test_primality(int x) {\n    if(x<2) return 0;\n    for(int k=2;(long long)k*k<=x;k++) if(x%k==0) return 0;\n    return 1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int x;\n    scanf(\"%d\",&x);\n    printf(\"%d\\n\",test_primality(x));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

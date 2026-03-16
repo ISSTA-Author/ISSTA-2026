@@ -45,6 +45,75 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "total_sum",
+          "code": "int total_sum(int *v, int n) {\n    int s = 0;\n    for (int i = 0; i < n; i++) s += v[i];\n    return s;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "total_product",
+          "code": "int total_product(int *v, int n) {\n    int p = 1;\n    for (int i = 0; i < n; i++) p *= v[i];\n    return p;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int v[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &v[i]);\n    printf(\"%d %d\\n\", total_sum(v, n), total_product(v, n));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "accumulate",
+          "code": "int accumulate(int *arr, int n) {\n    int s = 0;\n    int i = 0;\n    while (i < n) { s += arr[i]; i++; }\n    return s;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "multiply_all",
+          "code": "int multiply_all(int *arr, int n) {\n    int p = 1;\n    int i = 0;\n    while (i < n) { p *= arr[i]; i++; }\n    return p;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    printf(\"%d %d\\n\", accumulate(arr, n), multiply_all(arr, n));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "add_elements",
+          "code": "int add_elements(int *nums, int sz) {\n    int total = 0;\n    for (int k = 0; k < sz; k++) total += nums[k];\n    return total;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "product_elements",
+          "code": "int product_elements(int *nums, int sz) {\n    int prod = 1;\n    for (int k = 0; k < sz; k++) prod *= nums[k];\n    return prod;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int sz;\n    scanf(\"%d\", &sz);\n    int nums[sz];\n    for (int i = 0; i < sz; i++) scanf(\"%d\", &nums[i]);\n    printf(\"%d %d\\n\", add_elements(nums, sz), product_elements(nums, sz));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

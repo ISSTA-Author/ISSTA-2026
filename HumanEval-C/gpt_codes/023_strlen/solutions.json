@@ -35,6 +35,60 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "char_count",
+          "code": "int char_count(char *s) {\n    int n=0;\n    while(s[n]) n++;\n    return n;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%s\",s);\n    printf(\"%d\\n\",char_count(s));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "string_size",
+          "code": "int string_size(char *str) {\n    int sz=0;\n    while(str[sz]!=0) sz++;\n    return sz;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char str[1000];\n    scanf(\"%s\",str);\n    printf(\"%d\\n\",string_size(str));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "measure_str",
+          "code": "int measure_str(char *w) {\n    int k=0;\n    while(w[k]!='\\0') k++;\n    return k;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char w[1000];\n    scanf(\"%s\",w);\n    printf(\"%d\\n\",measure_str(w));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

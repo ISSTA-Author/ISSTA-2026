@@ -35,6 +35,60 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "insert_between",
+          "code": "void insert_between(int *arr, int n, int sep) {\n    for (int i = 0; i < n; i++) {\n        printf(\"%d\", arr[i]);\n        if (i < n - 1) printf(\" %d\", sep);\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n, sep;\n    scanf(\"%d %d\", &n, &sep);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    insert_between(arr, n, sep);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "weave_delimiter",
+          "code": "void weave_delimiter(int *vals, int len, int delim) {\n    int i = 0;\n    while (i < len) {\n        printf(\"%d\", vals[i]);\n        if (i < len - 1) printf(\" %d\", delim);\n        i++;\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int len, delim;\n    scanf(\"%d %d\", &len, &delim);\n    int vals[len];\n    for (int i = 0; i < len; i++) scanf(\"%d\", &vals[i]);\n    weave_delimiter(vals, len, delim);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "place_separator",
+          "code": "void place_separator(int *nums, int cnt, int s) {\n    for (int k = 0; k < cnt; k++) {\n        if (k > 0) printf(\" %d\", s);\n        printf(\"%d\", nums[k]);\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int cnt, s;\n    scanf(\"%d %d\", &cnt, &s);\n    int nums[cnt];\n    for (int i = 0; i < cnt; i++) scanf(\"%d\", &nums[i]);\n    place_separator(nums, cnt, s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

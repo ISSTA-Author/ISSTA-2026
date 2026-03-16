@@ -37,6 +37,63 @@
         "#include <stdio.h>",
         "#include <string.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "overlap_count",
+          "code": "int overlap_count(char *hay, char *needle) {\n    int cnt = 0, nlen = strlen(needle);\n    for (int i = 0; hay[i]; i++) {\n        int ok = 1;\n        for (int j = 0; j < nlen; j++) { if (hay[i+j] != needle[j]) { ok=0; break; } }\n        if (ok) cnt++;\n    }\n    return cnt;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char hay[1000], needle[1000];\n    scanf(\"%s %s\", hay, needle);\n    printf(\"%d\\n\", overlap_count(hay, needle));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "substr_count",
+          "code": "int substr_count(char *s, char *p) {\n    int n = 0, pl = strlen(p);\n    int i = 0;\n    while (s[i]) {\n        int match = 1;\n        for (int k = 0; k < pl; k++) if (s[i+k] != p[k]) { match=0; break; }\n        if (match) n++;\n        i++;\n    }\n    return n;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000], p[1000];\n    scanf(\"%s %s\", s, p);\n    printf(\"%d\\n\", substr_count(s, p));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "count_matches",
+          "code": "int count_matches(char *text, char *pat) {\n    int res = 0, plen = strlen(pat);\n    for (int i = 0; text[i]; i++) {\n        int found = 1;\n        for (int j = 0; j < plen; j++) { if (text[i+j] != pat[j]) { found=0; break; } }\n        if (found) res++;\n    }\n    return res;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char text[1000], pat[1000];\n    scanf(\"%s %s\", text, pat);\n    printf(\"%d\\n\", count_matches(text, pat));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
     }
   ]
 }

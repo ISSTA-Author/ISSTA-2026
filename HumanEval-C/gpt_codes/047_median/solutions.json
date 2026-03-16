@@ -1,14 +1,94 @@
 {
-  "clauses": [
+  "programs": [
     {
-      "clause_id": 1,
-      "description": "Calculate median",
-      "code": "double median(int* arr, int n) {\n    int sorted[n];\n    for (int i = 0; i < n; i++) sorted[i] = arr[i];\n    for (int i = 0; i < n - 1; i++) {\n        for (int j = 0; j < n - i - 1; j++) {\n            if (sorted[j] > sorted[j + 1]) {\n                int temp = sorted[j];\n                sorted[j] = sorted[j + 1];\n                sorted[j + 1] = temp;\n            }\n        }\n    }\n    if (n % 2 == 0) {\n        return (sorted[n/2 - 1] + sorted[n/2]) / 2.0;\n    }\n    return sorted[n/2];\n}"
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "median",
+          "code": "double median(int* arr, int n) {\n    int sorted[n];\n    for (int i = 0; i < n; i++) sorted[i] = arr[i];\n    for (int i = 0; i < n - 1; i++) {\n        for (int j = 0; j < n - i - 1; j++) {\n            if (sorted[j] > sorted[j + 1]) {\n                int temp = sorted[j];\n                sorted[j] = sorted[j + 1];\n                sorted[j + 1] = temp;\n            }\n        }\n    }\n    if (n % 2 == 0) {\n        return (sorted[n/2 - 1] + sorted[n/2]) / 2.0;\n    }\n    return sorted[n/2];\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    double result = median(arr, n);\n    if (result == (int)result) {\n        printf(\"%d\\n\", (int)result);\n    } else {\n        printf(\"%.1f\\n\", result);\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     },
     {
-      "clause_id": 2,
-      "description": "Main function with stdin/stdout",
-      "code": "int main() {\n    int n;\n    scanf(\"%d\", &n);\n    int arr[n];\n    for (int i = 0; i < n; i++) scanf(\"%d\", &arr[i]);\n    double result = median(arr, n);\n    if (result == (int)result) {\n        printf(\"%d\\n\", (int)result);\n    } else {\n        printf(\"%.1f\\n\", result);\n    }\n    return 0;\n}"
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "find_median",
+          "code": "double find_median(int *arr, int n) {\n    int s[n];\n    for(int i=0;i<n;i++) s[i]=arr[i];\n    for(int i=0;i<n-1;i++) for(int j=0;j<n-i-1;j++) if(s[j]>s[j+1]){int t=s[j];s[j]=s[j+1];s[j+1]=t;}\n    if(n%2==0) return (s[n/2-1]+s[n/2])/2.0;\n    return s[n/2];\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\",&n);\n    int arr[n];\n    for(int i=0;i<n;i++) scanf(\"%d\",&arr[i]);\n    double r=find_median(arr,n);\n    if(r==(int)r) printf(\"%d\\n\",(int)r);\n    else printf(\"%.1f\\n\",r);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "calc_median",
+          "code": "double calc_median(int *v, int sz) {\n    int tmp[sz];\n    for(int i=0;i<sz;i++) tmp[i]=v[i];\n    for(int i=0;i<sz-1;i++) for(int j=i+1;j<sz;j++) if(tmp[i]>tmp[j]){int t=tmp[i];tmp[i]=tmp[j];tmp[j]=t;}\n    if(sz%2==0) return (tmp[sz/2-1]+tmp[sz/2])/2.0;\n    return tmp[sz/2];\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int sz;\n    scanf(\"%d\",&sz);\n    int v[sz];\n    for(int i=0;i<sz;i++) scanf(\"%d\",&v[i]);\n    double m=calc_median(v,sz);\n    if(m==(int)m) printf(\"%d\\n\",(int)m);\n    else printf(\"%.1f\\n\",m);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "middle_value",
+          "code": "double middle_value(int *a, int n) {\n    int b[n];\n    for(int i=0;i<n;i++) b[i]=a[i];\n    int i=0;\n    while(i<n-1){int j=0;while(j<n-i-1){if(b[j]>b[j+1]){int t=b[j];b[j]=b[j+1];b[j+1]=t;}j++;}i++;}\n    if(n%2==0) return (b[n/2-1]+b[n/2])/2.0;\n    return b[n/2];\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int n;\n    scanf(\"%d\",&n);\n    int a[n];\n    for(int i=0;i<n;i++) scanf(\"%d\",&a[i]);\n    double m=middle_value(a,n);\n    if(m==(int)m) printf(\"%d\\n\",(int)m);\n    else printf(\"%.1f\\n\",m);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "get_median",
+          "code": "double get_median(int *nums, int cnt) {\n    int cpy[cnt];\n    for(int i=0;i<cnt;i++) cpy[i]=nums[i];\n    for(int i=0;i<cnt-1;i++) for(int j=0;j<cnt-i-1;j++) if(cpy[j]>cpy[j+1]){int tmp=cpy[j];cpy[j]=cpy[j+1];cpy[j+1]=tmp;}\n    if(cnt%2==0) return (cpy[cnt/2-1]+cpy[cnt/2])/2.0;\n    return cpy[cnt/2];\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    int cnt;\n    scanf(\"%d\",&cnt);\n    int nums[cnt];\n    for(int i=0;i<cnt;i++) scanf(\"%d\",&nums[i]);\n    double m=get_median(nums,cnt);\n    if(m==(int)m) printf(\"%d\\n\",(int)m);\n    else printf(\"%.1f\\n\",m);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

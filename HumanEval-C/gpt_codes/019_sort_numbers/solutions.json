@@ -47,6 +47,78 @@
         "#include <stdio.h>",
         "#include <string.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "name_to_val",
+          "code": "int name_to_val(char *w) {\n    if (!strcmp(w,\"zero\")) return 0; if (!strcmp(w,\"one\")) return 1;\n    if (!strcmp(w,\"two\")) return 2; if (!strcmp(w,\"three\")) return 3;\n    if (!strcmp(w,\"four\")) return 4; if (!strcmp(w,\"five\")) return 5;\n    if (!strcmp(w,\"six\")) return 6; if (!strcmp(w,\"seven\")) return 7;\n    if (!strcmp(w,\"eight\")) return 8; if (!strcmp(w,\"nine\")) return 9;\n    return -1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_num_words",
+          "code": "void sort_num_words(char *s) {\n    char ws[100][20]; int n=0;\n    char *tok = strtok(s, \" \");\n    while (tok) { strcpy(ws[n++], tok); tok = strtok(NULL, \" \"); }\n    for (int i=0;i<n-1;i++) for (int j=i+1;j<n;j++) if (name_to_val(ws[i])>name_to_val(ws[j])) { char t[20]; strcpy(t,ws[i]); strcpy(ws[i],ws[j]); strcpy(ws[j],t); }\n    for (int i=0;i<n;i++) { printf(\"%s\", ws[i]); if(i<n-1) printf(\" \"); }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%[^\\n]\", s);\n    sort_num_words(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "digit_name_order",
+          "code": "int digit_name_order(char *w) {\n    char *names[] = {\"zero\",\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\"};\n    for (int i=0;i<10;i++) if (!strcmp(w, names[i])) return i;\n    return -1;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "arrange_number_names",
+          "code": "void arrange_number_names(char *input) {\n    char words[100][20]; int cnt=0;\n    char *t = strtok(input, \" \");\n    while (t) { strcpy(words[cnt++], t); t = strtok(NULL, \" \"); }\n    for (int i=0;i<cnt-1;i++) for (int j=i+1;j<cnt;j++) if (digit_name_order(words[i])>digit_name_order(words[j])) { char buf[20]; strcpy(buf,words[i]); strcpy(words[i],words[j]); strcpy(words[j],buf); }\n    for (int i=0;i<cnt;i++) { printf(\"%s\", words[i]); if(i<cnt-1) printf(\" \"); }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char input[1000];\n    scanf(\"%[^\\n]\", input);\n    arrange_number_names(input);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "numword_rank",
+          "code": "int numword_rank(char *w) {\n    if (!strcmp(w,\"zero\")) return 0; if (!strcmp(w,\"one\")) return 1;\n    if (!strcmp(w,\"two\")) return 2; if (!strcmp(w,\"three\")) return 3;\n    if (!strcmp(w,\"four\")) return 4; if (!strcmp(w,\"five\")) return 5;\n    if (!strcmp(w,\"six\")) return 6; if (!strcmp(w,\"seven\")) return 7;\n    if (!strcmp(w,\"eight\")) return 8; return 9;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "sort_by_rank",
+          "code": "void sort_by_rank(char *line) {\n    char toks[100][20]; int cnt=0;\n    char *p = strtok(line, \" \");\n    while (p) { strcpy(toks[cnt++], p); p = strtok(NULL, \" \"); }\n    for (int i=0;i<cnt-1;i++) for (int j=i+1;j<cnt;j++) if (numword_rank(toks[i])>numword_rank(toks[j])) { char tmp[20]; strcpy(tmp,toks[i]); strcpy(toks[i],toks[j]); strcpy(toks[j],tmp); }\n    for (int i=0;i<cnt;i++) { printf(\"%s\", toks[i]); if(i<cnt-1) printf(\" \"); }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char line[1000];\n    scanf(\"%[^\\n]\", line);\n    sort_by_rank(line);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
     }
   ]
 }

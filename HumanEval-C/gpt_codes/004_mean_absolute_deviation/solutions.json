@@ -57,6 +57,93 @@
         "#include <stdio.h>",
         "#include <math.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "avg",
+          "code": "double avg(double *v, int n) {\n    double s = 0;\n    for (int i = 0; i < n; i++) s += v[i];\n    return s / n;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "abs_dev",
+          "code": "double abs_dev(double *v, int n, double m) {\n    double s = 0;\n    for (int i = 0; i < n; i++) s += fabs(v[i] - m);\n    return s / n;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\", &n);\n    double v[n];\n    for (int i = 0; i < n; i++) scanf(\"%lf\", &v[i]);\n    double m = avg(v, n);\n    printf(\"%f\\n\", abs_dev(v, n, m));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "compute_average",
+          "code": "double compute_average(double *nums, int cnt) {\n    double tot = 0;\n    int k = 0;\n    while (k < cnt) { tot += nums[k]; k++; }\n    return tot / cnt;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "compute_deviation",
+          "code": "double compute_deviation(double *nums, int cnt, double av) {\n    double tot = 0;\n    for (int k = 0; k < cnt; k++) tot += fabs(nums[k] - av);\n    return tot / cnt;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int cnt;\n    scanf(\"%d\", &cnt);\n    double nums[cnt];\n    for (int i = 0; i < cnt; i++) scanf(\"%lf\", &nums[i]);\n    double av = compute_average(nums, cnt);\n    printf(\"%f\\n\", compute_deviation(nums, cnt, av));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "get_mean",
+          "code": "double get_mean(double *arr, int sz) {\n    double total = 0.0;\n    for (int i = 0; i < sz; i++) total += arr[i];\n    return total / sz;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "get_mad",
+          "code": "double get_mad(double *arr, int sz, double mu) {\n    double total = 0.0;\n    for (int i = 0; i < sz; i++) total += fabs(arr[i] - mu);\n    return total / sz;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int sz;\n    scanf(\"%d\", &sz);\n    double arr[sz];\n    for (int i = 0; i < sz; i++) scanf(\"%lf\", &arr[i]);\n    double mu = get_mean(arr, sz);\n    printf(\"%f\\n\", get_mad(arr, sz, mu));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
     }
   ]
 }

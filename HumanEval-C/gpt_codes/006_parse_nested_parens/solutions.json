@@ -45,6 +45,75 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "nesting_depth",
+          "code": "int nesting_depth(char *s) {\n    int d = 0, peak = 0;\n    for (int i = 0; s[i]; i++) {\n        if (s[i] == '(') d++;\n        else if (s[i] == ')') d--;\n        if (d > peak) peak = d;\n    }\n    return peak;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[1000];\n    scanf(\"%s\", s);\n    printf(\"%d\\n\", nesting_depth(s));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "peak_depth",
+          "code": "int peak_depth(char *str) {\n    int level = 0, best = 0;\n    int i = 0;\n    while (str[i]) {\n        if (str[i] == '(') level++;\n        else if (str[i] == ')') level--;\n        if (level > best) best = level;\n        i++;\n    }\n    return best;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char str[1000];\n    scanf(\"%s\", str);\n    printf(\"%d\\n\", peak_depth(str));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "bracket_depth",
+          "code": "int bracket_depth(char *buf) {\n    int cur = 0, top = 0;\n    for (int k = 0; buf[k]; k++) {\n        if (buf[k] == '(') cur++;\n        else if (buf[k] == ')') cur--;\n        if (cur > top) top = cur;\n    }\n    return top;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char buf[1000];\n    scanf(\"%s\", buf);\n    printf(\"%d\\n\", bracket_depth(buf));\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

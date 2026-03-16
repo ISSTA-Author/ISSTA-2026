@@ -37,6 +37,63 @@
         "#include <stdio.h>",
         "#include <string.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "show_prefixes",
+          "code": "void show_prefixes(char *s) {\n    int n = strlen(s);\n    for (int i = 1; i <= n; i++) {\n        for (int j = 0; j < i; j++) printf(\"%c\", s[j]);\n        if (i < n) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char s[1000];\n    scanf(\"%s\", s);\n    show_prefixes(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "emit_prefixes",
+          "code": "void emit_prefixes(char *str) {\n    int sz = strlen(str);\n    int i = 1;\n    while (i <= sz) {\n        for (int k = 0; k < i; k++) printf(\"%c\", str[k]);\n        if (i < sz) printf(\" \");\n        i++;\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char str[1000];\n    scanf(\"%s\", str);\n    emit_prefixes(str);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "list_prefixes",
+          "code": "void list_prefixes(char *w) {\n    int n = strlen(w);\n    for (int len = 1; len <= n; len++) {\n        for (int p = 0; p < len; p++) printf(\"%c\", w[p]);\n        if (len < n) printf(\" \");\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    char w[1000];\n    scanf(\"%s\", w);\n    list_prefixes(w);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
     }
   ]
 }

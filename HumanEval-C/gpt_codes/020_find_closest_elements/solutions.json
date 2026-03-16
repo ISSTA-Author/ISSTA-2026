@@ -37,6 +37,63 @@
         "#include <stdio.h>",
         "#include <math.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "closest_pair",
+          "code": "void closest_pair(double *arr, int n) {\n    double best = 1e18;\n    int a=0, b=1;\n    for (int i=0;i<n-1;i++) for (int j=i+1;j<n;j++) { double d=fabs(arr[i]-arr[j]); if(d<best){best=d;a=i;b=j;} }\n    if(arr[a]<arr[b]) printf(\"%f %f\\n\",arr[a],arr[b]);\n    else printf(\"%f %f\\n\",arr[b],arr[a]);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    double arr[n];\n    for (int i=0;i<n;i++) scanf(\"%lf\",&arr[i]);\n    closest_pair(arr,n);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "min_dist_pair",
+          "code": "void min_dist_pair(double *v, int sz) {\n    double md = 1e18;\n    int p=0, q=1;\n    for (int i=0;i<sz-1;i++) for (int j=i+1;j<sz;j++) { double d=fabs(v[i]-v[j]); if(d<md){md=d;p=i;q=j;} }\n    double lo=v[p], hi=v[q];\n    if(lo>hi){double t=lo;lo=hi;hi=t;}\n    printf(\"%f %f\\n\",lo,hi);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int sz;\n    scanf(\"%d\",&sz);\n    double v[sz];\n    for (int i=0;i<sz;i++) scanf(\"%lf\",&v[i]);\n    min_dist_pair(v,sz);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "nearest_two",
+          "code": "void nearest_two(double *nums, int cnt) {\n    double min_d = 1e18;\n    int x=0,y=1;\n    for (int i=0;i<cnt;i++) for (int j=i+1;j<cnt;j++) { double d=fabs(nums[i]-nums[j]); if(d<min_d){min_d=d;x=i;y=j;} }\n    if(nums[x]<=nums[y]) printf(\"%f %f\\n\",nums[x],nums[y]);\n    else printf(\"%f %f\\n\",nums[y],nums[x]);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int cnt;\n    scanf(\"%d\",&cnt);\n    double nums[cnt];\n    for (int i=0;i<cnt;i++) scanf(\"%lf\",&nums[i]);\n    nearest_two(nums,cnt);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
     }
   ]
 }

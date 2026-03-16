@@ -1,6 +1,13 @@
 {
   "clause_wise_confidence": {
-    "concatenate_strings": {
+    "concat": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 1,
+        "total_programs": 1
+      }
+    },
+    "run": {
       "confidence_score": 1.0,
       "cluster_info": {
         "programs_in_consensus": 5,
@@ -13,10 +20,38 @@
         "programs_in_consensus": 5,
         "total_programs": 5
       }
+    },
+    "join_strings": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 1,
+        "total_programs": 1
+      }
+    },
+    "join_all": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 1,
+        "total_programs": 1
+      }
+    },
+    "append_all": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 1,
+        "total_programs": 1
+      }
+    },
+    "merge_strings": {
+      "confidence_score": 1.0,
+      "cluster_info": {
+        "programs_in_consensus": 1,
+        "total_programs": 1
+      }
     }
   },
   "overall_metrics": {
     "average_confidence": 1.0,
-    "total_clauses": 2
+    "total_clauses": 7
   }
 }

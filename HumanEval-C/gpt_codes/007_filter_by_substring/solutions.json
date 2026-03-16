@@ -37,6 +37,63 @@
         "#include <stdio.h>",
         "#include <string.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "keep_containing",
+          "code": "void keep_containing(char words[][100], int n, char *sub) {\n    int first = 1;\n    for (int i = 0; i < n; i++) {\n        if (strstr(words[i], sub)) {\n            if (!first) printf(\" \");\n            printf(\"%s\", words[i]);\n            first = 0;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    char sub[100];\n    scanf(\"%d %s\", &n, sub);\n    char words[n][100];\n    for (int i = 0; i < n; i++) scanf(\"%s\", words[i]);\n    keep_containing(words, n, sub);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "select_with_substr",
+          "code": "void select_with_substr(char items[][100], int cnt, char *needle) {\n    int idx = 0;\n    for (int i = 0; i < cnt; i++) {\n        if (strstr(items[i], needle) != NULL) {\n            if (idx > 0) printf(\" \");\n            printf(\"%s\", items[i]);\n            idx++;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int cnt;\n    char needle[100];\n    scanf(\"%d %s\", &cnt, needle);\n    char items[cnt][100];\n    for (int i = 0; i < cnt; i++) scanf(\"%s\", items[i]);\n    select_with_substr(items, cnt, needle);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "match_substring",
+          "code": "void match_substring(char strs[][100], int sz, char *pat) {\n    int cnt = 0;\n    for (int i = 0; i < sz; i++) {\n        if (strstr(strs[i], pat)) {\n            if (cnt > 0) printf(\" \");\n            printf(\"%s\", strs[i]);\n            cnt++;\n        }\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int sz;\n    char pat[100];\n    scanf(\"%d %s\", &sz, pat);\n    char strs[sz][100];\n    for (int i = 0; i < sz; i++) scanf(\"%s\", strs[i]);\n    match_substring(strs, sz, pat);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
     }
   ]
 }

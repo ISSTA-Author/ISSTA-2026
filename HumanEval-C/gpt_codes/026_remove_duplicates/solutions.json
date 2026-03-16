@@ -35,6 +35,60 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "dedup",
+          "code": "void dedup(int *arr, int n) {\n    int seen[1000],cnt=0;\n    for (int i=0;i<n;i++){int f=0;for(int j=0;j<cnt;j++)if(seen[j]==arr[i]){f=1;break;}if(!f)seen[cnt++]=arr[i];}\n    for (int i=0;i<cnt;i++){printf(\"%d\",seen[i]);if(i<cnt-1)printf(\" \");}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    scanf(\"%d\",&n);\n    int arr[n];\n    for(int i=0;i<n;i++) scanf(\"%d\",&arr[i]);\n    dedup(arr,n);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "filter_seen",
+          "code": "void filter_seen(int *nums, int sz) {\n    int buf[1000],cnt=0;\n    for (int i=0;i<sz;i++){int dup=0;for(int k=0;k<cnt;k++)if(buf[k]==nums[i]){dup=1;break;}if(!dup)buf[cnt++]=nums[i];}\n    for (int i=0;i<cnt;i++){if(i>0)printf(\" \");printf(\"%d\",buf[i]);}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int sz;\n    scanf(\"%d\",&sz);\n    int nums[sz];\n    for(int i=0;i<sz;i++) scanf(\"%d\",&nums[i]);\n    filter_seen(nums,sz);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "no_repeats",
+          "code": "void no_repeats(int *data, int len) {\n    int out[1000],n=0;\n    int i=0;\n    while(i<len){int present=0;for(int k=0;k<n;k++)if(out[k]==data[i]){present=1;break;}if(!present)out[n++]=data[i];i++;}\n    for(int i=0;i<n;i++){if(i)printf(\" \");printf(\"%d\",out[i]);}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int len;\n    scanf(\"%d\",&len);\n    int data[len];\n    for(int i=0;i<len;i++) scanf(\"%d\",&data[i]);\n    no_repeats(data,len);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

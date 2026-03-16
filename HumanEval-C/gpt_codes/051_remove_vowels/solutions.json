@@ -1,14 +1,99 @@
 {
-  "clauses": [
+  "programs": [
     {
-      "clause_id": 1,
-      "description": "Remove vowels from string",
-      "code": "void remove_vowels(char* str, char* result) {\n    int j = 0;\n    for (int i = 0; str[i]; i++) {\n        char c = str[i];\n        if (c != 'a' && c != 'e' && c != 'i' && c != 'o' && c != 'u' &&\n            c != 'A' && c != 'E' && c != 'I' && c != 'O' && c != 'U') {\n            result[j++] = c;\n        }\n    }\n    result[j] = '\\0';\n}"
+      "id": "prog1",
+      "clauses": [
+        {
+          "clause_id": "remove_vowels",
+          "code": "void remove_vowels(char* str, char* result) {\n    int j = 0;\n    for (int i = 0; str[i]; i++) {\n        char c = str[i];\n        if (c != 'a' && c != 'e' && c != 'i' && c != 'o' && c != 'u' &&\n            c != 'A' && c != 'E' && c != 'I' && c != 'O' && c != 'U') {\n            result[j++] = c;\n        }\n    }\n    result[j] = '\\0';\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char str[1000], result[1000];\n    if (fgets(str, sizeof(str), stdin)) {\n        str[strcspn(str, \"\\n\")] = 0;\n    } else {\n        str[0] = 0;\n    }\n    remove_vowels(str, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
     },
     {
-      "clause_id": 2,
-      "description": "Main function with stdin/stdout",
-      "code": "int main() {\n    char str[1000], result[1000];\n    if (fgets(str, sizeof(str), stdin)) {\n        str[strcspn(str, \"\\n\")] = 0;\n    } else {\n        str[0] = 0;\n    }\n    remove_vowels(str, result);\n    printf(\"%s\\n\", result);\n    return 0;\n}"
+      "id": "prog2",
+      "clauses": [
+        {
+          "clause_id": "strip_vowels",
+          "code": "void strip_vowels(char *s) {\n    for(int i=0;s[i];i++){\n        char c=s[i];\n        if(c!='a'&&c!='e'&&c!='i'&&c!='o'&&c!='u'&&c!='A'&&c!='E'&&c!='I'&&c!='O'&&c!='U')\n            printf(\"%c\",c);\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char s[1000];\n    scanf(\"%s\",s);\n    strip_vowels(s);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "drop_vowels",
+          "code": "void drop_vowels(char *str) {\n    char vowels[]=\"aeiouAEIOU\";\n    int i=0;\n    while(str[i]){\n        int is_v=0;\n        for(int k=0;vowels[k];k++) if(str[i]==vowels[k]){is_v=1;break;}\n        if(!is_v) printf(\"%c\",str[i]);\n        i++;\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char str[1000];\n    scanf(\"%s\",str);\n    drop_vowels(str);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "consonants_only",
+          "code": "void consonants_only(char *w) {\n    for(int k=0;w[k];k++){\n        char c=w[k];\n        if(c!='a'&&c!='e'&&c!='i'&&c!='o'&&c!='u'&&\n           c!='A'&&c!='E'&&c!='I'&&c!='O'&&c!='U')\n            putchar(c);\n    }\n    putchar('\\n');\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char w[1000];\n    scanf(\"%s\",w);\n    consonants_only(w);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "filter_vowels",
+          "code": "void filter_vowels(char *buf) {\n    for(int i=0;buf[i];i++){\n        char c=buf[i];\n        if(strchr(\"aeiouAEIOU\",c)==NULL) printf(\"%c\",c);\n    }\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    char buf[1000];\n    scanf(\"%s\",buf);\n    filter_vowels(buf);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <string.h>"
+      ]
     }
   ]
 }

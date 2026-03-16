@@ -1,7 +1,4 @@
 #include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <math.h>
 
 int add(int x, int y) {
     return x + y;
@@ -14,3 +11,20 @@ int main() {
     return 0;
 }
 
+int sum_two(int x, int y) {
+    return x + y;
+}
+
+int add_vals(int a, int b) {
+    int res=a;
+    res+=b;
+    return res;
+}
+
+int plus(int m, int n) {
+    return m + n;
+}
+
+int integer_add(int p, int q) {
+    return p + q;
+}

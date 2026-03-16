@@ -45,6 +45,75 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "invert_case",
+          "code": "void invert_case(char *s) {\n    for(int i=0;s[i];i++){if(s[i]>='a'&&s[i]<='z')printf(\"%c\",s[i]-32);else if(s[i]>='A'&&s[i]<='Z')printf(\"%c\",s[i]+32);else printf(\"%c\",s[i]);}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char s[1000];\n    scanf(\"%s\",s);\n    invert_case(s);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "toggle_case",
+          "code": "void toggle_case(char *str) {\n    int i=0;\n    while(str[i]){char c=str[i];if(c>='a'&&c<='z')printf(\"%c\",c-32);else if(c>='A'&&c<='Z')printf(\"%c\",c+32);else printf(\"%c\",c);i++;}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char str[1000];\n    scanf(\"%s\",str);\n    toggle_case(str);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "switch_case",
+          "code": "void switch_case(char *w) {\n    for(int k=0;w[k];k++){if(w[k]>='a'&&w[k]<='z')putchar(w[k]-32);else if(w[k]>='A'&&w[k]<='Z')putchar(w[k]+32);else putchar(w[k]);}\n    putchar('\\n');\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    char w[1000];\n    scanf(\"%s\",w);\n    switch_case(w);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

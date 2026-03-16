@@ -1,0 +1,260 @@
+2026-03-16 17:02:48,123 - ast_merger - INFO - Logging initialized. Log file: logs/merge_run_20260316_170248.log
+2026-03-16 17:02:48,123 - ast_merger.engine - INFO - Using libclang parser
+2026-03-16 17:02:48,126 - ast_merger.engine - INFO - Loading input from /home/arpit/Desktop/ISSTA-2026/HumanEval-C/gpt_codes/002_truncate_number/solutions.json
+2026-03-16 17:02:48,126 - ast_merger.engine - INFO - Loaded 5 programs
+2026-03-16 17:02:48,126 - ast_merger.engine - INFO - Parsing programs...
+2026-03-16 17:02:48,126 - ast_merger.engine - INFO - Parsing program prog1
+2026-03-16 17:02:48,171 - ast_merger.engine - INFO - Parsing program prog2
+2026-03-16 17:02:48,211 - ast_merger.engine - INFO - Parsing program prog3
+2026-03-16 17:02:48,246 - ast_merger.engine - INFO - Parsing program prog4
+2026-03-16 17:02:48,279 - ast_merger.engine - INFO - Parsing program prog5
+2026-03-16 17:02:48,314 - ast_merger.engine - INFO - Parsed 5 programs
+2026-03-16 17:02:48,314 - ast_merger.engine - INFO - Merging clauses...
+2026-03-16 17:02:48,314 - ast_merger.engine - INFO - Merging clause get_decimal_part (1 versions)
+2026-03-16 17:02:48,314 - ast_merger.composer - INFO - Merging clause get_decimal_part from 1 programs
+2026-03-16 17:02:48,314 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,314 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,314 - ast_merger.fingerprint - INFO - Found 4 consensus fragments from 4 clusters
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,315 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,315 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,315 - ast_merger.engine - INFO - Merging clause main (5 versions)
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO - Merging clause main from 5 programs
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO - Valid clauses: 5 out of 5
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO -   Clause 1: ast=present
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO -   Clause 2: ast=present
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO -   Clause 3: ast=present
+2026-03-16 17:02:48,315 - ast_merger.composer - INFO -   Clause 4: ast=present
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO - Found 9 consensus fragments from 9 clusters
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO - Computed 5 fingerprints from 5 clauses
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO - Sample pairwise similarities:
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO -   fp[0] vs fp[1]: 1.000 (size: 30 vs 30)
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO -   fp[0] vs fp[2]: 0.928 (size: 30 vs 25)
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO -   fp[1] vs fp[2]: 0.928 (size: 30 vs 25)
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO - Formed 1 clusters from 5 fingerprints
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO -   Cluster 0: size=5, indices=[0, 1, 2, 3, 4]
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=5, total=5
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 0 and 1: 1.000
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 0 and 2: 0.928
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 0 and 3: 0.928
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 0 and 4: 1.000
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 1 and 2: 0.928
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 1 and 3: 0.928
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 1 and 4: 1.000
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 2 and 3: 1.000
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 2 and 4: 0.928
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO -   Similarity between 3 and 4: 0.928
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO - Average internal similarity: 0.957
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO - Final confidence: 0.957
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO - Similarity-based clustering: 5/5 in majority cluster, avg_similarity=0.957, confidence=0.957
+2026-03-16 17:02:48,335 - ast_merger.engine - INFO - Merging clause truncate (1 versions)
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO - Merging clause truncate from 1 programs
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,335 - ast_merger.fingerprint - INFO - Found 4 consensus fragments from 4 clusters
+2026-03-16 17:02:48,335 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,336 - ast_merger.engine - INFO - Merging clause frac_part (1 versions)
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Merging clause frac_part from 1 programs
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Found 4 consensus fragments from 4 clusters
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,336 - ast_merger.engine - INFO - Merging clause decimal_portion (1 versions)
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Merging clause decimal_portion from 1 programs
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Found 5 consensus fragments from 5 clusters
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,336 - ast_merger.engine - INFO - Merging clause strip_integer (1 versions)
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Merging clause strip_integer from 1 programs
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Found 4 consensus fragments from 4 clusters
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,336 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,336 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,336 - ast_merger.engine - INFO - Merged 6 clauses
+2026-03-16 17:02:48,336 - ast_merger.engine - INFO - Assembling final program...
+2026-03-16 17:02:48,337 - ast_merger.composer - INFO - Resolving conflicts and assembling program
+2026-03-16 17:02:48,337 - ast_merger.engine - INFO - Program assembled successfully
+2026-03-16 17:02:48,337 - ast_merger.engine - INFO - Starting verification and repair loop...
+2026-03-16 17:02:48,337 - ast_merger.engine - INFO - Verification round 1/3
+2026-03-16 17:02:48,337 - ast_merger.verifier - INFO - Compiling with mode: local
+2026-03-16 17:02:48,361 - ast_merger.engine - INFO - ✓ Compilation successful
+2026-03-16 17:02:48,361 - ast_merger.engine - INFO - No tests to run
+2026-03-16 17:02:48,361 - ast_merger.engine - INFO - Computing metrics...
+2026-03-16 17:02:48,361 - ast_merger.engine - INFO - Metrics: {'total_clauses': 6, 'total_fragments': 6, 'average_confidence': 0.9928333333333333, 'compile_success': True}
+2026-03-16 17:02:48,362 - ast_merger.engine - INFO - Saving outputs...
+2026-03-16 17:02:48,362 - ast_merger.engine - INFO - ✓ Saved merged program to /home/arpit/Desktop/ISSTA-2026/HumanEval-C/gpt_codes/002_truncate_number/merged.c
+2026-03-16 17:02:48,362 - ast_merger.engine - INFO - ✓ Saved merge report to /home/arpit/Desktop/ISSTA-2026/HumanEval-C/gpt_codes/002_truncate_number/merge_report.json
+2026-03-16 17:02:48,362 - ast_merger.engine - INFO - ✓ Merge completed successfully
+2026-03-16 17:02:48,362 - ast_merger - INFO - Generated merged.c and confidence_report.json
+2026-03-16 17:02:48,533 - ast_merger - INFO - Logging initialized. Log file: logs/merge_run_20260316_170248.log
+2026-03-16 17:02:48,533 - ast_merger.engine - INFO - Using libclang parser
+2026-03-16 17:02:48,536 - ast_merger.engine - INFO - Loading input from /home/arpit/Desktop/ISSTA-2026/HumanEval-C/gpt_codes/003_below_zero/solutions.json
+2026-03-16 17:02:48,536 - ast_merger.engine - INFO - Loaded 5 programs
+2026-03-16 17:02:48,536 - ast_merger.engine - INFO - Parsing programs...
+2026-03-16 17:02:48,536 - ast_merger.engine - INFO - Parsing program prog1
+2026-03-16 17:02:48,589 - ast_merger.engine - INFO - Parsing program prog2
+2026-03-16 17:02:48,650 - ast_merger.engine - INFO - Parsing program prog3
+2026-03-16 17:02:48,701 - ast_merger.engine - INFO - Parsing program prog4
+2026-03-16 17:02:48,753 - ast_merger.engine - INFO - Parsing program prog5
+2026-03-16 17:02:48,811 - ast_merger.engine - INFO - Parsed 5 programs
+2026-03-16 17:02:48,811 - ast_merger.engine - INFO - Merging clauses...
+2026-03-16 17:02:48,812 - ast_merger.engine - INFO - Merging clause check_balance (1 versions)
+2026-03-16 17:02:48,812 - ast_merger.composer - INFO - Merging clause check_balance from 1 programs
+2026-03-16 17:02:48,812 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,812 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,812 - ast_merger.fingerprint - INFO - Found 9 consensus fragments from 9 clusters
+2026-03-16 17:02:48,812 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,812 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,812 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,812 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,812 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,812 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,813 - ast_merger.engine - INFO - Merging clause run (5 versions)
+2026-03-16 17:02:48,813 - ast_merger.composer - INFO - Merging clause run from 5 programs
+2026-03-16 17:02:48,813 - ast_merger.composer - INFO - Valid clauses: 5 out of 5
+2026-03-16 17:02:48,813 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,813 - ast_merger.composer - INFO -   Clause 1: ast=present
+2026-03-16 17:02:48,813 - ast_merger.composer - INFO -   Clause 2: ast=present
+2026-03-16 17:02:48,813 - ast_merger.composer - INFO -   Clause 3: ast=present
+2026-03-16 17:02:48,813 - ast_merger.composer - INFO -   Clause 4: ast=present
+2026-03-16 17:02:48,930 - ast_merger.fingerprint - INFO - Found 12 consensus fragments from 14 clusters
+2026-03-16 17:02:48,930 - ast_merger.composer - INFO - Computed 5 fingerprints from 5 clauses
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO - Sample pairwise similarities:
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   fp[0] vs fp[1]: 1.000 (size: 60 vs 60)
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   fp[0] vs fp[2]: 0.900 (size: 60 vs 56)
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   fp[1] vs fp[2]: 0.900 (size: 60 vs 56)
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO - Formed 1 clusters from 5 fingerprints
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   Cluster 0: size=5, indices=[0, 1, 2, 3, 4]
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=5, total=5
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 0 and 1: 1.000
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 0 and 2: 0.900
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 0 and 3: 0.900
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 0 and 4: 0.900
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 1 and 2: 0.900
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 1 and 3: 0.900
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 1 and 4: 0.900
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 2 and 3: 1.000
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 2 and 4: 1.000
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO -   Similarity between 3 and 4: 1.000
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO - Average internal similarity: 0.940
+2026-03-16 17:02:48,931 - ast_merger.fingerprint - INFO - Final confidence: 0.940
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO - Similarity-based clustering: 5/5 in majority cluster, avg_similarity=0.940, confidence=0.940
+2026-03-16 17:02:48,931 - ast_merger.composer - WARNING - Type conflict for ops: int[n] vs int[cnt]
+2026-03-16 17:02:48,931 - ast_merger.engine - INFO - Merging clause main (5 versions)
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO - Merging clause main from 5 programs
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO - Valid clauses: 5 out of 5
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   Clause 1: ast=present
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   Clause 2: ast=present
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   Clause 3: ast=present
+2026-03-16 17:02:48,931 - ast_merger.composer - INFO -   Clause 4: ast=present
+2026-03-16 17:02:48,933 - ast_merger.fingerprint - INFO - Found 4 consensus fragments from 4 clusters
+2026-03-16 17:02:48,933 - ast_merger.composer - INFO - Computed 5 fingerprints from 5 clauses
+2026-03-16 17:02:48,933 - ast_merger.composer - INFO - Sample pairwise similarities:
+2026-03-16 17:02:48,933 - ast_merger.composer - INFO -   fp[0] vs fp[1]: 1.000 (size: 7 vs 7)
+2026-03-16 17:02:48,933 - ast_merger.composer - INFO -   fp[0] vs fp[2]: 1.000 (size: 7 vs 7)
+2026-03-16 17:02:48,933 - ast_merger.composer - INFO -   fp[1] vs fp[2]: 1.000 (size: 7 vs 7)
+2026-03-16 17:02:48,933 - ast_merger.composer - INFO - Formed 1 clusters from 5 fingerprints
+2026-03-16 17:02:48,933 - ast_merger.composer - INFO -   Cluster 0: size=5, indices=[0, 1, 2, 3, 4]
+2026-03-16 17:02:48,933 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=5, total=5
+2026-03-16 17:02:48,933 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,933 - ast_merger.fingerprint - INFO -   Similarity between 0 and 1: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 0 and 2: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 0 and 3: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 0 and 4: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 1 and 2: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 1 and 3: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 1 and 4: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 2 and 3: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 2 and 4: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO -   Similarity between 3 and 4: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO - Average internal similarity: 1.000
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO - Final confidence: 1.000
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Similarity-based clustering: 5/5 in majority cluster, avg_similarity=1.000, confidence=1.000
+2026-03-16 17:02:48,934 - ast_merger.engine - INFO - Merging clause goes_negative (1 versions)
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Merging clause goes_negative from 1 programs
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO - Found 9 consensus fragments from 9 clusters
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,934 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,934 - ast_merger.engine - INFO - Merging clause goes_below (1 versions)
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Merging clause goes_below from 1 programs
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,934 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,935 - ast_merger.fingerprint - INFO - Found 9 consensus fragments from 9 clusters
+2026-03-16 17:02:48,935 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,935 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,935 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,935 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,935 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,935 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,935 - ast_merger.engine - INFO - Merging clause hits_negative (1 versions)
+2026-03-16 17:02:48,935 - ast_merger.composer - INFO - Merging clause hits_negative from 1 programs
+2026-03-16 17:02:48,935 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,935 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,936 - ast_merger.fingerprint - INFO - Found 9 consensus fragments from 9 clusters
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,936 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,936 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,936 - ast_merger.engine - INFO - Merging clause account_negative (1 versions)
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Merging clause account_negative from 1 programs
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Valid clauses: 1 out of 1
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO -   Clause 0: ast=present
+2026-03-16 17:02:48,936 - ast_merger.fingerprint - INFO - Found 9 consensus fragments from 9 clusters
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Computed 1 fingerprints from 1 clauses
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Formed 1 clusters from 1 fingerprints
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO -   Cluster 0: size=1, indices=[0]
+2026-03-16 17:02:48,936 - ast_merger.fingerprint - INFO - Computing confidence: cluster_size=1, total=1
+2026-03-16 17:02:48,936 - ast_merger.fingerprint - INFO - Base confidence: 1.000
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Single implementation selected, confidence=1.000
+2026-03-16 17:02:48,936 - ast_merger.engine - INFO - Merged 7 clauses
+2026-03-16 17:02:48,936 - ast_merger.engine - INFO - Assembling final program...
+2026-03-16 17:02:48,936 - ast_merger.composer - INFO - Resolving conflicts and assembling program
+2026-03-16 17:02:48,936 - ast_merger.engine - INFO - Program assembled successfully
+2026-03-16 17:02:48,936 - ast_merger.engine - INFO - Starting verification and repair loop...
+2026-03-16 17:02:48,936 - ast_merger.engine - INFO - Verification round 1/3
+2026-03-16 17:02:48,936 - ast_merger.verifier - INFO - Compiling with mode: local
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - ✓ Compilation successful
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - No tests to run
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - Computing metrics...
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - Metrics: {'total_clauses': 7, 'total_fragments': 7, 'average_confidence': 0.9914285714285713, 'compile_success': True}
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - Saving outputs...
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - ✓ Saved merged program to /home/arpit/Desktop/ISSTA-2026/HumanEval-C/gpt_codes/003_below_zero/merged.c
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - ✓ Saved merge report to /home/arpit/Desktop/ISSTA-2026/HumanEval-C/gpt_codes/003_below_zero/merge_report.json
+2026-03-16 17:02:48,963 - ast_merger.engine - INFO - ✓ Merge completed successfully
+2026-03-16 17:02:48,963 - ast_merger - INFO - Generated merged.c and confidence_report.json

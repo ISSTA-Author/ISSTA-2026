@@ -37,6 +37,63 @@
         "#include <stdio.h>",
         "#include <math.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "elements_within_range",
+          "code": "int elements_within_range(double *vals, int sz, double thr) {\n    for (int p = 0; p < sz; p++) {\n        for (int q = p + 1; q < sz; q++) {\n            double d = vals[p] - vals[q];\n            if (d < 0) d = -d;\n            if (d < thr) return 1;\n        }\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int sz;\n    double thr;\n    scanf(\"%d %lf\", &sz, &thr);\n    double vals[sz];\n    for (int i = 0; i < sz; i++) scanf(\"%lf\", &vals[i]);\n    printf(\"%s\\n\", elements_within_range(vals, sz, thr) ? \"True\" : \"False\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "nearby_pair_exists",
+          "code": "int nearby_pair_exists(double *seq, int len, double limit) {\n    int i = 0;\n    while (i < len) {\n        int j = i + 1;\n        while (j < len) {\n            if (fabs(seq[i] - seq[j]) < limit) return 1;\n            j++;\n        }\n        i++;\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int len;\n    double limit;\n    scanf(\"%d %lf\", &len, &limit);\n    double seq[len];\n    for (int i = 0; i < len; i++) scanf(\"%lf\", &seq[i]);\n    printf(\"%s\\n\", nearby_pair_exists(seq, len, limit) ? \"True\" : \"False\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "close_enough",
+          "code": "int close_enough(double *items, int n, double eps) {\n    for (int a = 0; a < n - 1; a++) {\n        for (int b = a + 1; b < n; b++) {\n            if (fabs(items[a] - items[b]) < eps) return 1;\n        }\n    }\n    return 0;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    int n;\n    double eps;\n    scanf(\"%d %lf\", &n, &eps);\n    double items[n];\n    for (int i = 0; i < n; i++) scanf(\"%lf\", &items[i]);\n    printf(\"%s\\n\", close_enough(items, n, eps) ? \"True\" : \"False\");\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>",
+        "#include <math.h>"
+      ]
     }
   ]
 }

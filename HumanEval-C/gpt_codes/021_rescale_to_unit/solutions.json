@@ -45,6 +45,75 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "unit_scale",
+          "code": "void unit_scale(double *arr, int n) {\n    double lo=arr[0], hi=arr[0];\n    for (int i=1;i<n;i++){if(arr[i]<lo)lo=arr[i];if(arr[i]>hi)hi=arr[i];}\n    double r=hi-lo;\n    for (int i=0;i<n;i++){printf(\"%f\",(arr[i]-lo)/r);if(i<n-1)printf(\" \");}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int n;\n    scanf(\"%d\",&n);\n    double arr[n];\n    for (int i=0;i<n;i++) scanf(\"%lf\",&arr[i]);\n    unit_scale(arr,n);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "minmax_scale",
+          "code": "void minmax_scale(double *v, int cnt) {\n    double mn=v[0], mx=v[0];\n    for (int i=1;i<cnt;i++){if(v[i]<mn)mn=v[i];if(v[i]>mx)mx=v[i];}\n    double span=mx-mn;\n    for (int i=0;i<cnt;i++){printf(\"%f\",(v[i]-mn)/span);if(i<cnt-1)printf(\" \");}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int cnt;\n    scanf(\"%d\",&cnt);\n    double v[cnt];\n    for (int i=0;i<cnt;i++) scanf(\"%lf\",&v[i]);\n    minmax_scale(v,cnt);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "normalize_range",
+          "code": "void normalize_range(double *data, int sz) {\n    double a=data[0], b=data[0];\n    for (int i=1;i<sz;i++){if(data[i]<a)a=data[i];if(data[i]>b)b=data[i];}\n    double d=b-a;\n    for (int i=0;i<sz;i++){printf(\"%f\",(data[i]-a)/d);if(i<sz-1)printf(\" \");}\n    printf(\"\\n\");\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "run",
+          "code": "void run(void) {\n\n    int sz;\n    scanf(\"%d\",&sz);\n    double data[sz];\n    for (int i=0;i<sz;i++) scanf(\"%lf\",&data[i]);\n    normalize_range(data,sz);\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main() {\n    run();\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }

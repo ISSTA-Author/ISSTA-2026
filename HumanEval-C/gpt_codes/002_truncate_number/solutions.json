@@ -35,6 +35,60 @@
       "includes": [
         "#include <stdio.h>"
       ]
+    },
+    {
+      "id": "prog3",
+      "clauses": [
+        {
+          "clause_id": "frac_part",
+          "code": "double frac_part(double v) {\n    return v - (int)v;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    double v;\n    scanf(\"%lf\", &v);\n    printf(\"%f\\n\", frac_part(v));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog4",
+      "clauses": [
+        {
+          "clause_id": "decimal_portion",
+          "code": "double decimal_portion(double val) {\n    int whole = (int)val;\n    return val - whole;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    double val;\n    scanf(\"%lf\", &val);\n    printf(\"%f\\n\", decimal_portion(val));\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
+    },
+    {
+      "id": "prog5",
+      "clauses": [
+        {
+          "clause_id": "strip_integer",
+          "code": "double strip_integer(double number) {\n    return number - (int)number;\n}",
+          "shared_variables": {}
+        },
+        {
+          "clause_id": "main",
+          "code": "int main(void) {\n    double number;\n    scanf(\"%lf\", &number);\n    double res = strip_integer(number);\n    printf(\"%f\\n\", res);\n    return 0;\n}",
+          "shared_variables": {}
+        }
+      ],
+      "includes": [
+        "#include <stdio.h>"
+      ]
     }
   ]
 }
